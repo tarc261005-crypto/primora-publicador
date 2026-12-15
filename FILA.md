@@ -1,8 +1,8 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 15/12/2026 16:33 (horário de Brasília).
+Atualizado em 15/12/2026 17:11 (horário de Brasília).
 
-**15 agendados** · **47 publicados** · **0 com erro** · ⚠️ fila do feed vazia
+**0 agendados** · **62 publicados** · **0 com erro** · ⚠️ fila do feed vazia
 
 ## 👥 Seguir hoje (15/12)
 
@@ -12,12 +12,12 @@ Nenhum post publicado hoje ainda.
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
-| ter 15/12 17:00 | story | 15 stories da lista de ganhadores | Goianésia - GO | ⏳ agendado |
 
 ## ✅ Últimas publicadas
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
+| ter 15/12 17:00 | story | 15 stories da lista de ganhadores | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/stories/primoradestaques/4052917904550794535) |
 | seg 23/11 15:29 | post (carrossel) | Encantare Decor (CLIENTE PAGO) | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/DgGBrnhidCk/) |
 | dom 22/11 09:00 | post (carrossel) | SG Beauty Salão | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/DgDj3R7if4-/) |
 | sáb 21/11 19:00 | post (carrossel) | Studio Jaque Vieira | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/DgBRWuTDfyx/) |
@@ -33,18 +33,3 @@ Nenhum post publicado hoje ainda.
 | qua 18/11 17:30 | post (carrossel) | Espaço EOS (CLIENTE PAGO) | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Df5XiV_F1BU/) |
 | qua 18/11 13:00 | post (carrossel) | Marta Semi Joias | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Df45H47l91h/) |
 | qua 18/11 09:00 | post (carrossel) | DK Mineiros | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Df4dcD5kdLW/) |
-| ter 17/11 19:00 | post (carrossel) | Elaine Acessórios | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Df3Dq5XF7rO/) |
-| ter 17/11 13:00 | post (carrossel) | KM Lash Design | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Df2br31IDXr/) |
-| ter 17/11 09:00 | post (carrossel) | Laura Lafite Estética | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Df2AdVJl-4m/) |
-| seg 16/11 19:00 | post (carrossel) | Bella Paper Personalizados | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Df0eIesiexo/) |
-| seg 16/11 13:00 | post (carrossel) | Diego Abílio Eletricista | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dfz4CUWlxlm/) |
-| seg 16/11 09:00 | post (carrossel) | Kathllyn Designer | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/DfzpN2LEcJH/) |
-| dom 15/11 19:00 | post (carrossel) | Dra. Letícia Borges | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dfx4a8BGHJO/) |
-| dom 15/11 13:00 | post (carrossel) | Thatalú Brechó Boutique | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/DfxPjMfE4bl/) |
-| dom 15/11 09:00 | post (carrossel) | Boutique Amiga | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dfw1HVJjelg/) |
-| sáb 14/11 19:00 | post (carrossel) | Alessandra F Studio | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/DfvTfTJDMb1/) |
-| sáb 14/11 13:00 | post (carrossel) | LR Moda Fitness | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/DfuqjVOo_RD/) |
-| sáb 14/11 09:00 | post (carrossel) | Jordanne Silva Advocacia | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/DfuQJZFF_-0/) |
-| sex 13/11 19:00 | post (carrossel) | NL Estética Automotiva | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/DfsvSIkl5EB/) |
-| sex 13/11 13:00 | post (carrossel) | Dra. Danielly Porphirio | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/DfsHP1ZDAUs/) |
-| sex 13/11 09:00 | post (carrossel) | Aurora Multimarcas | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/DfrtSREF79Z/) |
