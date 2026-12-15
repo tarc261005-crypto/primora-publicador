@@ -1,8 +1,8 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 15/12/2026 01:59 (horário de Brasília).
+Atualizado em 15/12/2026 16:33 (horário de Brasília).
 
-**0 agendados** · **47 publicados** · **0 com erro** · ⚠️ fila do feed vazia
+**15 agendados** · **47 publicados** · **0 com erro** · ⚠️ fila do feed vazia
 
 ## 👥 Seguir hoje (15/12)
 
@@ -12,6 +12,7 @@ Nenhum post publicado hoje ainda.
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
+| ter 15/12 17:00 | story | 15 stories da lista de ganhadores | Goianésia - GO | ⏳ agendado |
 
 ## ✅ Últimas publicadas
 
