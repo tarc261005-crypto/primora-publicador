@@ -1,10 +1,10 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 26/12/2026 21:38 (horário de Brasília).
+Atualizado em 27/12/2026 04:06 (horário de Brasília).
 
 **0 agendados** · **62 publicados** · **0 com erro** · ⚠️ fila do feed vazia
 
-## 👥 Seguir hoje (26/12)
+## 👥 Seguir hoje (27/12)
 
 Nenhum post publicado hoje ainda.
 
