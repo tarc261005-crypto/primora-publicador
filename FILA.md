@@ -1,8 +1,8 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 28/12/2026 14:41 (horário de Brasília).
+Atualizado em 28/12/2026 16:55 (horário de Brasília).
 
-**0 agendados** · **62 publicados** · **0 com erro** · ⚠️ fila do feed vazia
+**3 agendados** · **62 publicados** · **0 com erro** · posts do feed garantidos até **seg 28/12**
 
 ## 👥 Seguir hoje (28/12)
 
@@ -12,6 +12,9 @@ Nenhum post publicado hoje ainda.
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
+| seg 28/12 16:55 | post (carrossel) | BioNet Computadores | Goianésia - GO | ⏳ agendado |
+| seg 28/12 18:00 | post (carrossel) | Arena Automação | Goianésia - GO | ⏳ agendado |
+| seg 28/12 20:00 | post (carrossel) | Auto Peças do Bil | Goianésia - GO | ⏳ agendado |
 
 ## ✅ Últimas publicadas
 

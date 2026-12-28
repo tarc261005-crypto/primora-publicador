@@ -1015,5 +1015,53 @@
   "media_id": "18105806063059518",
   "publicado_em": "2026-12-15T20:11:38+00:00",
   "permalink": "https://www.instagram.com/stories/primoradestaques/4052917904550794535"
+ },
+ {
+  "id": "feed-bionet-computadores-goianesia",
+  "tipo": "carrossel",
+  "cidade": "Goianésia - GO",
+  "empresa": "BioNet Computadores",
+  "imagens": [
+   "midia/goianesia/feed/bionet-computadores-goianesia-1.jpg",
+   "midia/goianesia/feed/bionet-computadores-goianesia-2.jpg"
+  ],
+  "legenda": "Parabéns, BioNet Computadores! 🏆\n\n@bionetcomp é Destaque do Ano 2026 em Goianésia-GO, na categoria Assistência técnica de informática.\n\nQuem é de Goianésia já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Goianesia #Primora",
+  "collabs": [
+   "bionetcomp"
+  ],
+  "quando": "2026-12-28T16:55:37-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-arena-automacao-goianesia",
+  "tipo": "carrossel",
+  "cidade": "Goianésia - GO",
+  "empresa": "Arena Automação",
+  "imagens": [
+   "midia/goianesia/feed/arena-automacao-goianesia-1.jpg",
+   "midia/goianesia/feed/arena-automacao-goianesia-2.jpg"
+  ],
+  "legenda": "Parabéns, Arena Automação! 🏆\n\n@arenaautomacao_gsia é Destaque do Ano 2026 em Goianésia-GO, na categoria Automação de portões.\n\nQuem é de Goianésia já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Goianesia #Primora",
+  "collabs": [
+   "arenaautomacao_gsia"
+  ],
+  "quando": "2026-12-28T18:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-auto-pecas-do-bil-goianesia",
+  "tipo": "carrossel",
+  "cidade": "Goianésia - GO",
+  "empresa": "Auto Peças do Bil",
+  "imagens": [
+   "midia/goianesia/feed/auto-pecas-do-bil-goianesia-1.jpg",
+   "midia/goianesia/feed/auto-pecas-do-bil-goianesia-2.jpg"
+  ],
+  "legenda": "Parabéns, Auto Peças do Bil! 🏆\n\n@autopecasdobil é Destaque do Ano 2026 em Goianésia-GO, na categoria Autopeças.\n\nQuem é de Goianésia já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Goianesia #Primora",
+  "collabs": [
+   "autopecasdobil"
+  ],
+  "quando": "2026-12-28T20:00:00-03:00",
+  "status": "pendente"
  }
 ]
