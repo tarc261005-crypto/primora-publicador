@@ -1,8 +1,8 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 28/12/2026 16:55 (horário de Brasília).
+Atualizado em 28/12/2026 17:26 (horário de Brasília).
 
-**3 agendados** · **62 publicados** · **0 com erro** · posts do feed garantidos até **seg 28/12**
+**63 agendados** · **62 publicados** · **0 com erro** · posts do feed garantidos até **sáb 09/01**
 
 ## 👥 Seguir hoje (28/12)
 
@@ -15,6 +15,66 @@ Nenhum post publicado hoje ainda.
 | seg 28/12 16:55 | post (carrossel) | BioNet Computadores | Goianésia - GO | ⏳ agendado |
 | seg 28/12 18:00 | post (carrossel) | Arena Automação | Goianésia - GO | ⏳ agendado |
 | seg 28/12 20:00 | post (carrossel) | Auto Peças do Bil | Goianésia - GO | ⏳ agendado |
+| ter 29/12 09:00 | post (carrossel) | Lucrete Barbearia | Goianésia - GO | ⏳ agendado |
+| ter 29/12 12:00 | post (carrossel) | Franciele Carrilho Body Piercer | Goianésia - GO | ⏳ agendado |
+| ter 29/12 15:00 | post (carrossel) | One Box | Goianésia - GO | ⏳ agendado |
+| ter 29/12 18:00 | post (carrossel) | Agrofazenda | Goianésia - GO | ⏳ agendado |
+| ter 29/12 20:00 | post (carrossel) | Black Prime Centro Automotivo | Goianésia - GO | ⏳ agendado |
+| qua 30/12 09:00 | post (carrossel) | Leila Assessoria e Cerimonial | Goianésia - GO | ⏳ agendado |
+| qua 30/12 12:00 | post (carrossel) | BM Estética + Laser | Goianésia - GO | ⏳ agendado |
+| qua 30/12 15:00 | post (carrossel) | Face Imagem Digital | Goianésia - GO | ⏳ agendado |
+| qua 30/12 18:00 | post (carrossel) | Vet HS | Goianésia - GO | ⏳ agendado |
+| qua 30/12 20:00 | post (carrossel) | Ateliê do Doce | Goianésia - GO | ⏳ agendado |
+| qui 31/12 09:00 | post (carrossel) | Construtora Mendes | Goianésia - GO | ⏳ agendado |
+| qui 31/12 12:00 | post (carrossel) | Suprema Decorações | Goianésia - GO | ⏳ agendado |
+| qui 31/12 15:00 | post (carrossel) | Instituto Menos Pelo Depilação e Spa | Goianésia - GO | ⏳ agendado |
+| qui 31/12 18:00 | post (carrossel) | Atacadão da Construção | Goianésia - GO | ⏳ agendado |
+| qui 31/12 20:00 | post (carrossel) | Studio Cleisiane Xavier | Goianésia - GO | ⏳ agendado |
+| sex 01/01 09:00 | post (carrossel) | Educandário Infantil | Goianésia - GO | ⏳ agendado |
+| sex 01/01 12:00 | post (carrossel) | Five Escola de Idiomas | Goianésia - GO | ⏳ agendado |
+| sex 01/01 15:00 | post (carrossel) | Live English | Goianésia - GO | ⏳ agendado |
+| sex 01/01 18:00 | post (carrossel) | AEG Goianésia | Goianésia - GO | ⏳ agendado |
+| sex 01/01 20:00 | post (carrossel) | Seu Personalizado | Goianésia - GO | ⏳ agendado |
+| sáb 02/01 09:00 | post (carrossel) | Micaele Moraes | Goianésia - GO | ⏳ agendado |
+| sáb 02/01 12:00 | post (carrossel) | Luana Martins Fono | Goianésia - GO | ⏳ agendado |
+| sáb 02/01 15:00 | post (carrossel) | Ercília Fotografia | Goianésia - GO | ⏳ agendado |
+| sáb 02/01 18:00 | post (carrossel) | Bruno Gesseiro | Goianésia - GO | ⏳ agendado |
+| sáb 02/01 20:00 | post (carrossel) | Mercadinho do Vale | Goianésia - GO | ⏳ agendado |
+| dom 03/01 09:00 | post (carrossel) | Goiatuba Hotel | Goianésia - GO | ⏳ agendado |
+| dom 03/01 12:00 | post (carrossel) | Laboratório São Lucas | Goianésia - GO | ⏳ agendado |
+| dom 03/01 15:00 | post (carrossel) | NaChapa Lanchonete | Goianésia - GO | ⏳ agendado |
+| dom 03/01 18:00 | post (carrossel) | Luc Sports | Goianésia - GO | ⏳ agendado |
+| dom 03/01 20:00 | post (carrossel) | Loja do Bebê | Goianésia - GO | ⏳ agendado |
+| seg 04/01 09:00 | post (carrossel) | Goianésia Importados | Goianésia - GO | ⏳ agendado |
+| seg 04/01 12:00 | post (carrossel) | JM Flex Colchões | Goianésia - GO | ⏳ agendado |
+| seg 04/01 15:00 | post (carrossel) | Só Colchões | Goianésia - GO | ⏳ agendado |
+| seg 04/01 18:00 | post (carrossel) | Goiás Tripas | Goianésia - GO | ⏳ agendado |
+| seg 04/01 20:00 | post (carrossel) | Compra Certa Goianésia | Goianésia - GO | ⏳ agendado |
+| ter 05/01 09:00 | post (carrossel) | Tratores e Cia | Goianésia - GO | ⏳ agendado |
+| ter 05/01 12:00 | post (carrossel) | Miranda Ferragens | Goianésia - GO | ⏳ agendado |
+| ter 05/01 15:00 | post (carrossel) | Shop do Marceneiro | Goianésia - GO | ⏳ agendado |
+| ter 05/01 18:00 | post (carrossel) | Fermarcs Ferramentas | Goianésia - GO | ⏳ agendado |
+| ter 05/01 20:00 | post (carrossel) | Eletraluz | Goianésia - GO | ⏳ agendado |
+| qua 06/01 09:00 | post (carrossel) | Energiza Materiais Elétricos | Goianésia - GO | ⏳ agendado |
+| qua 06/01 12:00 | post (carrossel) | LG Hidráulica | Goianésia - GO | ⏳ agendado |
+| qua 06/01 15:00 | post (carrossel) | Arco Íris Móveis | Goianésia - GO | ⏳ agendado |
+| qua 06/01 18:00 | post (carrossel) | MSC Pneus | Goianésia - GO | ⏳ agendado |
+| qua 06/01 20:00 | post (carrossel) | Encanto Boutique | Goianésia - GO | ⏳ agendado |
+| qui 07/01 09:00 | post (carrossel) | Alta Tintas | Goianésia - GO | ⏳ agendado |
+| qui 07/01 12:00 | post (carrossel) | Império das Cores | Goianésia - GO | ⏳ agendado |
+| qui 07/01 15:00 | post (carrossel) | Casa dos Importados | Goianésia - GO | ⏳ agendado |
+| qui 07/01 18:00 | post (carrossel) | Priscila Santana Beauty | Goianésia - GO | ⏳ agendado |
+| qui 07/01 20:00 | post (carrossel) | Studio Naiara Sousa | Goianésia - GO | ⏳ agendado |
+| sex 08/01 09:00 | post (carrossel) | Studio Gabriela Santos | Goianésia - GO | ⏳ agendado |
+| sex 08/01 12:00 | post (carrossel) | Rally Motos | Goianésia - GO | ⏳ agendado |
+| sex 08/01 15:00 | post (carrossel) | Digitec Rastreamento | Goianésia - GO | ⏳ agendado |
+| sex 08/01 18:00 | post (carrossel) | Scarpas Restaurante | Goianésia - GO | ⏳ agendado |
+| sex 08/01 20:00 | post (carrossel) | Bom Jesus Veículos | Goianésia - GO | ⏳ agendado |
+| sáb 09/01 09:00 | post (carrossel) | Sorveteria Master Mel | Goianésia - GO | ⏳ agendado |
+| sáb 09/01 12:00 | post (carrossel) | Supermercado Favorito | Goianésia - GO | ⏳ agendado |
+| sáb 09/01 15:00 | post (carrossel) | Geo-Mapa Topografia | Goianésia - GO | ⏳ agendado |
+| sáb 09/01 18:00 | post (carrossel) | CDR Transportadora | Goianésia - GO | ⏳ agendado |
+| sáb 09/01 20:00 | post (carrossel) | CR Videomaker | Goianésia - GO | ⏳ agendado |
 
 ## ✅ Últimas publicadas
 
