@@ -2,7 +2,7 @@ name: Publicar no Instagram
 
 on:
   schedule:
-    - cron: "7 * * * *"   # de hora em hora; publica o que já venceu na fila
+    - cron: "7,22,37,52 * * * *"   # tenta a cada 15 min: o GitHub pula muitas rodadas; publica o que já venceu na fila
   workflow_dispatch:
 
 permissions:
