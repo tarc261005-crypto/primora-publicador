@@ -1,8 +1,8 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 28/12/2026 18:31 (horário de Brasília).
+Atualizado em 28/12/2026 20:09 (horário de Brasília).
 
-**61 agendados** · **64 publicados** · **0 com erro** · posts do feed garantidos até **sáb 09/01**
+**60 agendados** · **65 publicados** · **0 com erro** · posts do feed garantidos até **sáb 09/01**
 
 ## 👥 Seguir hoje (28/12)
 
@@ -10,12 +10,12 @@ Toque no @ e siga pela @primoradestaques:
 
 - [ ] [@bionetcomp](https://www.instagram.com/bionetcomp/) · BioNet Computadores · 16:55
 - [ ] [@arenaautomacao_gsia](https://www.instagram.com/arenaautomacao_gsia/) · Arena Automação · 18:00
+- [ ] [@autopecasdobil](https://www.instagram.com/autopecasdobil/) · Auto Peças do Bil · 20:00
 
 ## ⏳ Próximas publicações
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
-| seg 28/12 20:00 | post (carrossel) | Auto Peças do Bil | Goianésia - GO | ⏳ agendado |
 | ter 29/12 09:00 | post (carrossel) | Lucrete Barbearia | Goianésia - GO | ⏳ agendado |
 | ter 29/12 12:00 | post (carrossel) | Franciele Carrilho Body Piercer | Goianésia - GO | ⏳ agendado |
 | ter 29/12 15:00 | post (carrossel) | One Box | Goianésia - GO | ⏳ agendado |
@@ -81,6 +81,7 @@ Toque no @ e siga pela @primoradestaques:
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
+| seg 28/12 20:00 | post (carrossel) | Auto Peças do Bil | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhgpjn6IZws/) |
 | seg 28/12 18:00 | post (carrossel) | Arena Automação | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhgeVxNjSzx/) |
 | seg 28/12 16:55 | post (carrossel) | BioNet Computadores | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhgXsAHl7zX/) |
 | ter 15/12 17:00 | story | 15 stories da lista de ganhadores | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/stories/primoradestaques/4052917904550794535) |
@@ -96,4 +97,3 @@ Toque no @ e siga pela @primoradestaques:
 | qui 19/11 13:00 | post (carrossel) | Raílla Maquiadora | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Df7d4s9INAw/) |
 | qui 19/11 09:00 | post (carrossel) | Evillyn Make | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Df7Cr04jbQ9/) |
 | qua 18/11 19:00 | post (carrossel) | Nosso Cubinho Plus Size | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Df5oR9_Ca8j/) |
-| qua 18/11 17:30 | post (carrossel) | Espaço EOS (CLIENTE PAGO) | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Df5XiV_F1BU/) |
