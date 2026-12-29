@@ -1186,6 +1186,630 @@
   "status": "pendente"
  },
  {
+  "id": "feed-tais-moura-jatai",
+  "tipo": "carrossel",
+  "cidade": "Jataí - GO",
+  "empresa": "Taís Moura",
+  "imagens": [
+   "midia/jatai/feed/tais-moura-jatai-1.jpg",
+   "midia/jatai/feed/tais-moura-jatai-2.jpg"
+  ],
+  "legenda": "Parabéns, Taís Moura! 🏆\n\n@taismouranail é Destaque do Ano 2026 em Jataí-GO, na categoria Curso de nail designer.\n\nQuem é de Jataí já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Jatai #Primora",
+  "collabs": [
+   "taismouranail"
+  ],
+  "quando": "2026-12-30T15:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-janaina-oliveira-jatai",
+  "tipo": "carrossel",
+  "cidade": "Jataí - GO",
+  "empresa": "Janaina Oliveira",
+  "imagens": [
+   "midia/jatai/feed/janaina-oliveira-jatai-1.jpg",
+   "midia/jatai/feed/janaina-oliveira-jatai-2.jpg"
+  ],
+  "legenda": "Parabéns, Janaina Oliveira! 🏆\n\n@janainalashdesigner_jataigo é Destaque do Ano 2026 em Jataí-GO, na categoria Cílios e sobrancelhas.\n\nQuem é de Jataí já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Jatai #Primora",
+  "collabs": [
+   "janainalashdesigner_jataigo"
+  ],
+  "quando": "2026-12-30T18:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-marias-studio-jatai",
+  "tipo": "carrossel",
+  "cidade": "Jataí - GO",
+  "empresa": "Marias Studio",
+  "imagens": [
+   "midia/jatai/feed/marias-studio-jatai-1.jpg",
+   "midia/jatai/feed/marias-studio-jatai-2.jpg"
+  ],
+  "legenda": "Parabéns, Marias Studio! 🏆\n\n@marias_studio_ é Destaque do Ano 2026 em Jataí-GO, na categoria Salão de beleza.\n\nQuem é de Jataí já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Jatai #Primora",
+  "collabs": [
+   "marias_studio_"
+  ],
+  "quando": "2026-12-30T20:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-janaina-silva-massoterapia-jatai",
+  "tipo": "carrossel",
+  "cidade": "Jataí - GO",
+  "empresa": "Janaina Silva Massoterapia",
+  "imagens": [
+   "midia/jatai/feed/janaina-silva-massoterapia-jatai-1.jpg",
+   "midia/jatai/feed/janaina-silva-massoterapia-jatai-2.jpg"
+  ],
+  "legenda": "Parabéns, Janaina Silva Massoterapia! 🏆\n\n@massoterapiajatai é Destaque do Ano 2026 em Jataí-GO, na categoria Drenagem linfática.\n\nQuem é de Jataí já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Jatai #Primora",
+  "collabs": [
+   "massoterapiajatai"
+  ],
+  "quando": "2026-12-31T09:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-bruna-rafaela-trancista-jatai",
+  "tipo": "carrossel",
+  "cidade": "Jataí - GO",
+  "empresa": "Bruna Rafaela Trancista",
+  "imagens": [
+   "midia/jatai/feed/bruna-rafaela-trancista-jatai-1.jpg",
+   "midia/jatai/feed/bruna-rafaela-trancista-jatai-2.jpg"
+  ],
+  "legenda": "Parabéns, Bruna Rafaela Trancista! 🏆\n\n@brunarafaela_trancista é Destaque do Ano 2026 em Jataí-GO, na categoria Trancista.\n\nQuem é de Jataí já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Jatai #Primora",
+  "collabs": [
+   "brunarafaela_trancista"
+  ],
+  "quando": "2026-12-31T12:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-paty-tattoo-estudio-jatai",
+  "tipo": "carrossel",
+  "cidade": "Jataí - GO",
+  "empresa": "Paty Tattoo Estúdio",
+  "imagens": [
+   "midia/jatai/feed/paty-tattoo-estudio-jatai-1.jpg",
+   "midia/jatai/feed/paty-tattoo-estudio-jatai-2.jpg"
+  ],
+  "legenda": "Parabéns, Paty Tattoo Estúdio! 🏆\n\n@patytatooestudio1 é Destaque do Ano 2026 em Jataí-GO, na categoria Tatuagem de traço fino.\n\nQuem é de Jataí já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Jatai #Primora",
+  "collabs": [
+   "patytatooestudio1"
+  ],
+  "quando": "2026-12-31T15:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-max-burger-jatai",
+  "tipo": "carrossel",
+  "cidade": "Jataí - GO",
+  "empresa": "Max Burger",
+  "imagens": [
+   "midia/jatai/feed/max-burger-jatai-1.jpg",
+   "midia/jatai/feed/max-burger-jatai-2.jpg"
+  ],
+  "legenda": "Parabéns, Max Burger! 🏆\n\n@maxburgerhamburgueriaartesanal é Destaque do Ano 2026 em Jataí-GO, na categoria Hambúrguer artesanal.\n\nQuem é de Jataí já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Jatai #Primora",
+  "collabs": [
+   "maxburgerhamburgueriaartesanal"
+  ],
+  "quando": "2026-12-31T18:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-bolos-da-maria-lucia-jatai",
+  "tipo": "carrossel",
+  "cidade": "Jataí - GO",
+  "empresa": "Bolos da Maria Lúcia",
+  "imagens": [
+   "midia/jatai/feed/bolos-da-maria-lucia-jatai-1.jpg",
+   "midia/jatai/feed/bolos-da-maria-lucia-jatai-2.jpg"
+  ],
+  "legenda": "Parabéns, Bolos da Maria Lúcia! 🏆\n\n@maria.lucia.bolos é Destaque do Ano 2026 em Jataí-GO, na categoria Bolos caseiros.\n\nQuem é de Jataí já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Jatai #Primora",
+  "collabs": [
+   "maria.lucia.bolos"
+  ],
+  "quando": "2026-12-31T20:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-patisserie-jatai",
+  "tipo": "carrossel",
+  "cidade": "Jataí - GO",
+  "empresa": "PATIsserie",
+  "imagens": [
+   "midia/jatai/feed/patisserie-jatai-1.jpg",
+   "midia/jatai/feed/patisserie-jatai-2.jpg"
+  ],
+  "legenda": "Parabéns, PATIsserie! 🏆\n\n@patisseriejatai é Destaque do Ano 2026 em Jataí-GO, na categoria Pâtisserie.\n\nQuem é de Jataí já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Jatai #Primora",
+  "collabs": [
+   "patisseriejatai"
+  ],
+  "quando": "2027-01-01T09:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-bar-da-lena-jatai",
+  "tipo": "carrossel",
+  "cidade": "Jataí - GO",
+  "empresa": "Bar da Lena",
+  "imagens": [
+   "midia/jatai/feed/bar-da-lena-jatai-1.jpg",
+   "midia/jatai/feed/bar-da-lena-jatai-2.jpg"
+  ],
+  "legenda": "Parabéns, Bar da Lena! 🏆\n\n@bardalena2026 é Destaque do Ano 2026 em Jataí-GO, na categoria Bar.\n\nQuem é de Jataí já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Jatai #Primora",
+  "collabs": [
+   "bardalena2026"
+  ],
+  "quando": "2027-01-01T12:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-emporio-beer-jatai",
+  "tipo": "carrossel",
+  "cidade": "Jataí - GO",
+  "empresa": "Empório Beer",
+  "imagens": [
+   "midia/jatai/feed/emporio-beer-jatai-1.jpg",
+   "midia/jatai/feed/emporio-beer-jatai-2.jpg"
+  ],
+  "legenda": "Parabéns, Empório Beer! 🏆\n\n@convenienciaemporio_ é Destaque do Ano 2026 em Jataí-GO, na categoria Conveniência.\n\nQuem é de Jataí já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Jatai #Primora",
+  "collabs": [
+   "convenienciaemporio_"
+  ],
+  "quando": "2027-01-01T15:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-hortifruti-sabor-da-terra-jatai",
+  "tipo": "carrossel",
+  "cidade": "Jataí - GO",
+  "empresa": "Hortifruti Sabor da Terra",
+  "imagens": [
+   "midia/jatai/feed/hortifruti-sabor-da-terra-jatai-1.jpg",
+   "midia/jatai/feed/hortifruti-sabor-da-terra-jatai-2.jpg"
+  ],
+  "legenda": "Parabéns, Hortifruti Sabor da Terra! 🏆\n\n@sabordaterrajatai é Destaque do Ano 2026 em Jataí-GO, na categoria Hortifruti.\n\nQuem é de Jataí já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Jatai #Primora",
+  "collabs": [
+   "sabordaterrajatai"
+  ],
+  "quando": "2027-01-01T18:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-blitz-boutique-jatai",
+  "tipo": "carrossel",
+  "cidade": "Jataí - GO",
+  "empresa": "Blitz Boutique",
+  "imagens": [
+   "midia/jatai/feed/blitz-boutique-jatai-1.jpg",
+   "midia/jatai/feed/blitz-boutique-jatai-2.jpg"
+  ],
+  "legenda": "Parabéns, Blitz Boutique! 🏆\n\n@blitzboutiqueinstagram é Destaque do Ano 2026 em Jataí-GO, na categoria Moda multimarcas.\n\nQuem é de Jataí já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Jatai #Primora",
+  "collabs": [
+   "blitzboutiqueinstagram"
+  ],
+  "quando": "2027-01-01T20:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-doll-house-pet-spa-itumbiara",
+  "tipo": "carrossel",
+  "cidade": "Itumbiara - GO",
+  "empresa": "Doll House Pet Spa",
+  "imagens": [
+   "midia/itumbiara/feed/doll-house-pet-spa-itumbiara-1.jpg",
+   "midia/itumbiara/feed/doll-house-pet-spa-itumbiara-2.jpg"
+  ],
+  "legenda": "Parabéns, Doll House Pet Spa! 🏆\n\n@dollhousepetspa é Destaque do Ano 2026 em Itumbiara-GO, na categoria Pet spa.\n\nQuem é de Itumbiara já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Itumbiara #Primora",
+  "collabs": [
+   "dollhousepetspa"
+  ],
+  "quando": "2027-01-02T09:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-studio-ls-design-itumbiara",
+  "tipo": "carrossel",
+  "cidade": "Itumbiara - GO",
+  "empresa": "Studio LS Design",
+  "imagens": [
+   "midia/itumbiara/feed/studio-ls-design-itumbiara-1.jpg",
+   "midia/itumbiara/feed/studio-ls-design-itumbiara-2.jpg"
+  ],
+  "legenda": "Parabéns, Studio LS Design! 🏆\n\n@lash.studio_lsdesign é Destaque do Ano 2026 em Itumbiara-GO, na categoria Lash designer.\n\nQuem é de Itumbiara já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Itumbiara #Primora",
+  "collabs": [
+   "lash.studio_lsdesign"
+  ],
+  "quando": "2027-01-02T12:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-almaria-spa-itumbiara",
+  "tipo": "carrossel",
+  "cidade": "Itumbiara - GO",
+  "empresa": "Almaria Spa",
+  "imagens": [
+   "midia/itumbiara/feed/almaria-spa-itumbiara-1.jpg",
+   "midia/itumbiara/feed/almaria-spa-itumbiara-2.jpg"
+  ],
+  "legenda": "Parabéns, Almaria Spa! 🏆\n\n@almariaspa.massagem.itumbiara é Destaque do Ano 2026 em Itumbiara-GO, na categoria Spa e massagem.\n\nQuem é de Itumbiara já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Itumbiara #Primora",
+  "collabs": [
+   "almariaspa.massagem.itumbiara"
+  ],
+  "quando": "2027-01-02T15:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-lilia-lopes-jatai",
+  "tipo": "carrossel",
+  "cidade": "Jataí - GO",
+  "empresa": "Lilia Lopes",
+  "imagens": [
+   "midia/jatai/feed/lilia-lopes-jatai-1.jpg",
+   "midia/jatai/feed/lilia-lopes-jatai-2.jpg"
+  ],
+  "legenda": "Parabéns, Lilia Lopes! 🏆\n\n@lilialopesfono é Destaque do Ano 2026 em Jataí-GO, na categoria Fonoaudióloga.\n\nQuem é de Jataí já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Jatai #Primora",
+  "collabs": [
+   "lilialopesfono"
+  ],
+  "quando": "2027-01-02T18:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-natural-joy-jatai",
+  "tipo": "carrossel",
+  "cidade": "Jataí - GO",
+  "empresa": "Natural Joy",
+  "imagens": [
+   "midia/jatai/feed/natural-joy-jatai-1.jpg",
+   "midia/jatai/feed/natural-joy-jatai-2.jpg"
+  ],
+  "legenda": "Parabéns, Natural Joy! 🏆\n\n@naturaljoy_jatai é Destaque do Ano 2026 em Jataí-GO, na categoria Produtos naturais.\n\nQuem é de Jataí já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Jatai #Primora",
+  "collabs": [
+   "naturaljoy_jatai"
+  ],
+  "quando": "2027-01-02T20:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-angela-tiburcio-itumbiara",
+  "tipo": "carrossel",
+  "cidade": "Itumbiara - GO",
+  "empresa": "Ângela Tibúrcio",
+  "imagens": [
+   "midia/itumbiara/feed/angela-tiburcio-itumbiara-1.jpg",
+   "midia/itumbiara/feed/angela-tiburcio-itumbiara-2.jpg"
+  ],
+  "legenda": "Parabéns, Ângela Tibúrcio! 🏆\n\n@angelatiburcio é Destaque do Ano 2026 em Itumbiara-GO, na categoria Body piercing.\n\nQuem é de Itumbiara já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Itumbiara #Primora",
+  "collabs": [
+   "angelatiburcio"
+  ],
+  "quando": "2027-01-03T09:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-me-encanta-sorvetes-itumbiara",
+  "tipo": "carrossel",
+  "cidade": "Itumbiara - GO",
+  "empresa": "Me Encanta Sorvetes",
+  "imagens": [
+   "midia/itumbiara/feed/me-encanta-sorvetes-itumbiara-1.jpg",
+   "midia/itumbiara/feed/me-encanta-sorvetes-itumbiara-2.jpg"
+  ],
+  "legenda": "Parabéns, Me Encanta Sorvetes! 🏆\n\n@meencantasorvetes_itumbiara é Destaque do Ano 2026 em Itumbiara-GO, na categoria Sorvetes artesanais.\n\nQuem é de Itumbiara já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Itumbiara #Primora",
+  "collabs": [
+   "meencantasorvetes_itumbiara"
+  ],
+  "quando": "2027-01-03T12:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-duda-doceira-itumbiara",
+  "tipo": "carrossel",
+  "cidade": "Itumbiara - GO",
+  "empresa": "Duda Doceira",
+  "imagens": [
+   "midia/itumbiara/feed/duda-doceira-itumbiara-1.jpg",
+   "midia/itumbiara/feed/duda-doceira-itumbiara-2.jpg"
+  ],
+  "legenda": "Parabéns, Duda Doceira! 🏆\n\n@dudadoceira_ é Destaque do Ano 2026 em Itumbiara-GO, na categoria Doces e sobremesas.\n\nQuem é de Itumbiara já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Itumbiara #Primora",
+  "collabs": [
+   "dudadoceira_"
+  ],
+  "quando": "2027-01-03T15:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-mundo-da-limpeza-jatai",
+  "tipo": "carrossel",
+  "cidade": "Jataí - GO",
+  "empresa": "Mundo da Limpeza",
+  "imagens": [
+   "midia/jatai/feed/mundo-da-limpeza-jatai-1.jpg",
+   "midia/jatai/feed/mundo-da-limpeza-jatai-2.jpg"
+  ],
+  "legenda": "Parabéns, Mundo da Limpeza! 🏆\n\n@mundodalimpezajti é Destaque do Ano 2026 em Jataí-GO, na categoria Empresa de limpeza.\n\nQuem é de Jataí já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Jatai #Primora",
+  "collabs": [
+   "mundodalimpezajti"
+  ],
+  "quando": "2027-01-03T18:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-lucas-lima-pintor-jatai",
+  "tipo": "carrossel",
+  "cidade": "Jataí - GO",
+  "empresa": "Lucas Lima Pintor",
+  "imagens": [
+   "midia/jatai/feed/lucas-lima-pintor-jatai-1.jpg",
+   "midia/jatai/feed/lucas-lima-pintor-jatai-2.jpg"
+  ],
+  "legenda": "Parabéns, Lucas Lima Pintor! 🏆\n\n@lucaspintorjatai é Destaque do Ano 2026 em Jataí-GO, na categoria Pintura empresarial.\n\nQuem é de Jataí já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Jatai #Primora",
+  "collabs": [
+   "lucaspintorjatai"
+  ],
+  "quando": "2027-01-03T20:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-nadia-doces-itumbiara",
+  "tipo": "carrossel",
+  "cidade": "Itumbiara - GO",
+  "empresa": "Nádia Doces",
+  "imagens": [
+   "midia/itumbiara/feed/nadia-doces-itumbiara-1.jpg",
+   "midia/itumbiara/feed/nadia-doces-itumbiara-2.jpg"
+  ],
+  "legenda": "Parabéns, Nádia Doces! 🏆\n\n@_nadiadoces é Destaque do Ano 2026 em Itumbiara-GO, na categoria Doces delivery.\n\nQuem é de Itumbiara já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Itumbiara #Primora",
+  "collabs": [
+   "_nadiadoces"
+  ],
+  "quando": "2027-01-04T09:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-market-24h-itumbiara",
+  "tipo": "carrossel",
+  "cidade": "Itumbiara - GO",
+  "empresa": "Market 24h",
+  "imagens": [
+   "midia/itumbiara/feed/market-24h-itumbiara-1.jpg",
+   "midia/itumbiara/feed/market-24h-itumbiara-2.jpg"
+  ],
+  "legenda": "Parabéns, Market 24h! 🏆\n\n@market24iub é Destaque do Ano 2026 em Itumbiara-GO, na categoria Mercado 24 horas.\n\nQuem é de Itumbiara já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Itumbiara #Primora",
+  "collabs": [
+   "market24iub"
+  ],
+  "quando": "2027-01-04T12:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-lu-vi-presentes-e-conveniencia-itumbiara",
+  "tipo": "carrossel",
+  "cidade": "Itumbiara - GO",
+  "empresa": "Lu.Vi Presentes e Conveniência",
+  "imagens": [
+   "midia/itumbiara/feed/lu-vi-presentes-e-conveniencia-itumbiara-1.jpg",
+   "midia/itumbiara/feed/lu-vi-presentes-e-conveniencia-itumbiara-2.jpg"
+  ],
+  "legenda": "Parabéns, Lu.Vi Presentes e Conveniência! 🏆\n\n@luvi.presenteseconveniencia é Destaque do Ano 2026 em Itumbiara-GO, na categoria Presentes e conveniência.\n\nQuem é de Itumbiara já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Itumbiara #Primora",
+  "collabs": [
+   "luvi.presenteseconveniencia"
+  ],
+  "quando": "2027-01-04T15:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-cake-donuts-jatai",
+  "tipo": "carrossel",
+  "cidade": "Jataí - GO",
+  "empresa": "Cake Donuts",
+  "imagens": [
+   "midia/jatai/feed/cake-donuts-jatai-1.jpg",
+   "midia/jatai/feed/cake-donuts-jatai-2.jpg"
+  ],
+  "legenda": "Parabéns, Cake Donuts! 🏆\n\n@cake_donuts__jatai é Destaque do Ano 2026 em Jataí-GO, na categoria Donuts.\n\nQuem é de Jataí já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Jatai #Primora",
+  "collabs": [
+   "cake_donuts__jatai"
+  ],
+  "quando": "2027-01-04T18:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-ronaldo-huther-jatai",
+  "tipo": "carrossel",
+  "cidade": "Jataí - GO",
+  "empresa": "Ronaldo Huther",
+  "imagens": [
+   "midia/jatai/feed/ronaldo-huther-jatai-1.jpg",
+   "midia/jatai/feed/ronaldo-huther-jatai-2.jpg"
+  ],
+  "legenda": "Parabéns, Ronaldo Huther! 🏆\n\n@ofotograforonaldo é Destaque do Ano 2026 em Jataí-GO, na categoria Fotografia de eventos.\n\nQuem é de Jataí já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Jatai #Primora",
+  "collabs": [
+   "ofotograforonaldo"
+  ],
+  "quando": "2027-01-04T20:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-gabriela-gontijo-itumbiara",
+  "tipo": "carrossel",
+  "cidade": "Itumbiara - GO",
+  "empresa": "Gabriela Gontijo",
+  "imagens": [
+   "midia/itumbiara/feed/gabriela-gontijo-itumbiara-1.jpg",
+   "midia/itumbiara/feed/gabriela-gontijo-itumbiara-2.jpg"
+  ],
+  "legenda": "Parabéns, Gabriela Gontijo! 🏆\n\n@fonogabrielagontijo é Destaque do Ano 2026 em Itumbiara-GO, na categoria Fonoaudióloga infantil.\n\nQuem é de Itumbiara já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Itumbiara #Primora",
+  "collabs": [
+   "fonogabrielagontijo"
+  ],
+  "quando": "2027-01-05T09:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-arco-iris-kids-itumbiara",
+  "tipo": "carrossel",
+  "cidade": "Itumbiara - GO",
+  "empresa": "Arco-Íris Kids",
+  "imagens": [
+   "midia/itumbiara/feed/arco-iris-kids-itumbiara-1.jpg",
+   "midia/itumbiara/feed/arco-iris-kids-itumbiara-2.jpg"
+  ],
+  "legenda": "Parabéns, Arco-Íris Kids! 🏆\n\n@arcoiriskids_iub é Destaque do Ano 2026 em Itumbiara-GO, na categoria Enxoval e moda infantil.\n\nQuem é de Itumbiara já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Itumbiara #Primora",
+  "collabs": [
+   "arcoiriskids_iub"
+  ],
+  "quando": "2027-01-05T12:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-konnection-academia-itumbiara",
+  "tipo": "carrossel",
+  "cidade": "Itumbiara - GO",
+  "empresa": "Konnection Academia",
+  "imagens": [
+   "midia/itumbiara/feed/konnection-academia-itumbiara-1.jpg",
+   "midia/itumbiara/feed/konnection-academia-itumbiara-2.jpg"
+  ],
+  "legenda": "Parabéns, Konnection Academia! 🏆\n\n@konnection.academia é Destaque do Ano 2026 em Itumbiara-GO, na categoria Academia.\n\nQuem é de Itumbiara já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Itumbiara #Primora",
+  "collabs": [
+   "konnection.academia"
+  ],
+  "quando": "2027-01-05T15:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-larissa-dutra-personal-itumbiara",
+  "tipo": "carrossel",
+  "cidade": "Itumbiara - GO",
+  "empresa": "Larissa Dutra Personal",
+  "imagens": [
+   "midia/itumbiara/feed/larissa-dutra-personal-itumbiara-1.jpg",
+   "midia/itumbiara/feed/larissa-dutra-personal-itumbiara-2.jpg"
+  ],
+  "legenda": "Parabéns, Larissa Dutra Personal! 🏆\n\n@larissadutrag.personal é Destaque do Ano 2026 em Itumbiara-GO, na categoria Personal trainer.\n\nQuem é de Itumbiara já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Itumbiara #Primora",
+  "collabs": [
+   "larissadutrag.personal"
+  ],
+  "quando": "2027-01-05T18:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-daiane-marques-jatai",
+  "tipo": "carrossel",
+  "cidade": "Jataí - GO",
+  "empresa": "Daiane Marques",
+  "imagens": [
+   "midia/jatai/feed/daiane-marques-jatai-1.jpg",
+   "midia/jatai/feed/daiane-marques-jatai-2.jpg"
+  ],
+  "legenda": "Parabéns, Daiane Marques! 🏆\n\n@psidaianemarques é Destaque do Ano 2026 em Jataí-GO, na categoria Psicóloga infantil.\n\nQuem é de Jataí já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Jatai #Primora",
+  "collabs": [
+   "psidaianemarques"
+  ],
+  "quando": "2027-01-05T20:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-carvalho-eletrificacoes-itumbiara",
+  "tipo": "carrossel",
+  "cidade": "Itumbiara - GO",
+  "empresa": "Carvalho Eletrificações",
+  "imagens": [
+   "midia/itumbiara/feed/carvalho-eletrificacoes-itumbiara-1.jpg",
+   "midia/itumbiara/feed/carvalho-eletrificacoes-itumbiara-2.jpg"
+  ],
+  "legenda": "Parabéns, Carvalho Eletrificações! 🏆\n\n@carvalhoeletrificacoes0 é Destaque do Ano 2026 em Itumbiara-GO, na categoria Material elétrico.\n\nQuem é de Itumbiara já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Itumbiara #Primora",
+  "collabs": [
+   "carvalhoeletrificacoes0"
+  ],
+  "quando": "2027-01-06T09:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-lav-lav-itumbiara",
+  "tipo": "carrossel",
+  "cidade": "Itumbiara - GO",
+  "empresa": "Lav Lav",
+  "imagens": [
+   "midia/itumbiara/feed/lav-lav-itumbiara-1.jpg",
+   "midia/itumbiara/feed/lav-lav-itumbiara-2.jpg"
+  ],
+  "legenda": "Parabéns, Lav Lav! 🏆\n\n@lavlavautoservico é Destaque do Ano 2026 em Itumbiara-GO, na categoria Lavanderia self-service.\n\nQuem é de Itumbiara já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Itumbiara #Primora",
+  "collabs": [
+   "lavlavautoservico"
+  ],
+  "quando": "2027-01-06T12:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-lauren-carvalho-itumbiara",
+  "tipo": "carrossel",
+  "cidade": "Itumbiara - GO",
+  "empresa": "Lauren Carvalho",
+  "imagens": [
+   "midia/itumbiara/feed/lauren-carvalho-itumbiara-1.jpg",
+   "midia/itumbiara/feed/lauren-carvalho-itumbiara-2.jpg"
+  ],
+  "legenda": "Parabéns, Lauren Carvalho! 🏆\n\n@laurencarvalhowedding é Destaque do Ano 2026 em Itumbiara-GO, na categoria Fotografia de casamento.\n\nQuem é de Itumbiara já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Itumbiara #Primora",
+  "collabs": [
+   "laurencarvalhowedding"
+  ],
+  "quando": "2027-01-06T15:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-aquarela-decoracoes-itumbiara",
+  "tipo": "carrossel",
+  "cidade": "Itumbiara - GO",
+  "empresa": "Aquarela Decorações",
+  "imagens": [
+   "midia/itumbiara/feed/aquarela-decoracoes-itumbiara-1.jpg",
+   "midia/itumbiara/feed/aquarela-decoracoes-itumbiara-2.jpg"
+  ],
+  "legenda": "Parabéns, Aquarela Decorações! 🏆\n\n@aquareladecoracoesiub é Destaque do Ano 2026 em Itumbiara-GO, na categoria Decoração de festas.\n\nQuem é de Itumbiara já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Itumbiara #Primora",
+  "collabs": [
+   "aquareladecoracoesiub"
+  ],
+  "quando": "2027-01-06T18:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-lua-english-itumbiara",
+  "tipo": "carrossel",
+  "cidade": "Itumbiara - GO",
+  "empresa": "Lua English",
+  "imagens": [
+   "midia/itumbiara/feed/lua-english-itumbiara-1.jpg",
+   "midia/itumbiara/feed/lua-english-itumbiara-2.jpg"
+  ],
+  "legenda": "Parabéns, Lua English! 🏆\n\n@lua_english é Destaque do Ano 2026 em Itumbiara-GO, na categoria Professora de inglês.\n\nQuem é de Itumbiara já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Itumbiara #Primora",
+  "collabs": [
+   "lua_english"
+  ],
+  "quando": "2027-01-06T20:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-balletto-estudio-de-danca-itumbiara",
+  "tipo": "carrossel",
+  "cidade": "Itumbiara - GO",
+  "empresa": "Balletto Estúdio de Dança",
+  "imagens": [
+   "midia/itumbiara/feed/balletto-estudio-de-danca-itumbiara-1.jpg",
+   "midia/itumbiara/feed/balletto-estudio-de-danca-itumbiara-2.jpg"
+  ],
+  "legenda": "Parabéns, Balletto Estúdio de Dança! 🏆\n\n@ballettostudiodedanca é Destaque do Ano 2026 em Itumbiara-GO, na categoria Balé.\n\nQuem é de Itumbiara já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Itumbiara #Primora",
+  "collabs": [
+   "ballettostudiodedanca"
+  ],
+  "quando": "2027-01-07T09:00:00-03:00",
+  "status": "pendente"
+ },
+ {
   "id": "feed-face-imagem-digital-goianesia",
   "tipo": "carrossel",
   "cidade": "Goianésia - GO",
@@ -1198,7 +1822,7 @@
   "collabs": [
    "faceimagemdigital"
   ],
-  "quando": "2026-12-30T15:00:00-03:00",
+  "quando": "2027-01-07T12:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1214,7 +1838,7 @@
   "collabs": [
    "clinicaveths"
   ],
-  "quando": "2026-12-30T18:00:00-03:00",
+  "quando": "2027-01-07T15:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1230,7 +1854,7 @@
   "collabs": [
    "ateliedodoce.gio"
   ],
-  "quando": "2026-12-30T20:00:00-03:00",
+  "quando": "2027-01-07T18:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1246,7 +1870,7 @@
   "collabs": [
    "mendesconstrutoraa"
   ],
-  "quando": "2026-12-31T09:00:00-03:00",
+  "quando": "2027-01-07T20:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1262,7 +1886,7 @@
   "collabs": [
    "suprema.decoracoes"
   ],
-  "quando": "2026-12-31T12:00:00-03:00",
+  "quando": "2027-01-08T09:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1278,7 +1902,7 @@
   "collabs": [
    "institutomenospelo"
   ],
-  "quando": "2026-12-31T15:00:00-03:00",
+  "quando": "2027-01-08T12:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1294,7 +1918,7 @@
   "collabs": [
    "atacadaodaconstrucao1"
   ],
-  "quando": "2026-12-31T18:00:00-03:00",
+  "quando": "2027-01-08T15:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1310,7 +1934,7 @@
   "collabs": [
    "cleisi_designer"
   ],
-  "quando": "2026-12-31T20:00:00-03:00",
+  "quando": "2027-01-08T18:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1326,7 +1950,7 @@
   "collabs": [
    "eitiaminervina"
   ],
-  "quando": "2027-01-01T09:00:00-03:00",
+  "quando": "2027-01-08T20:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1342,7 +1966,7 @@
   "collabs": [
    "fivegoianesia"
   ],
-  "quando": "2027-01-01T12:00:00-03:00",
+  "quando": "2027-01-09T09:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1358,7 +1982,7 @@
   "collabs": [
    "liveenglish"
   ],
-  "quando": "2027-01-01T15:00:00-03:00",
+  "quando": "2027-01-09T12:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1374,7 +1998,7 @@
   "collabs": [
    "a.e.g_goianesia"
   ],
-  "quando": "2027-01-01T18:00:00-03:00",
+  "quando": "2027-01-09T15:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1390,7 +2014,7 @@
   "collabs": [
    "seupersonalizado_goianesia"
   ],
-  "quando": "2027-01-01T20:00:00-03:00",
+  "quando": "2027-01-09T18:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1406,7 +2030,7 @@
   "collabs": [
    "micaelemoraes26"
   ],
-  "quando": "2027-01-02T09:00:00-03:00",
+  "quando": "2027-01-09T20:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1422,7 +2046,7 @@
   "collabs": [
    "conhecendoafono"
   ],
-  "quando": "2027-01-02T12:00:00-03:00",
+  "quando": "2027-01-10T09:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1438,7 +2062,7 @@
   "collabs": [
    "erciliafotografia"
   ],
-  "quando": "2027-01-02T15:00:00-03:00",
+  "quando": "2027-01-10T12:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1454,7 +2078,7 @@
   "collabs": [
    "mercadinhodovale29"
   ],
-  "quando": "2027-01-02T18:00:00-03:00",
+  "quando": "2027-01-10T15:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1470,7 +2094,7 @@
   "collabs": [
    "goiatubahotel"
   ],
-  "quando": "2027-01-02T20:00:00-03:00",
+  "quando": "2027-01-10T18:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1486,7 +2110,7 @@
   "collabs": [
    "saolucasgoianesia"
   ],
-  "quando": "2027-01-03T09:00:00-03:00",
+  "quando": "2027-01-10T20:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1502,7 +2126,7 @@
   "collabs": [
    "lanchonete_nachapa"
   ],
-  "quando": "2027-01-03T12:00:00-03:00",
+  "quando": "2027-01-11T09:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1518,7 +2142,7 @@
   "collabs": [
    "lucsports7"
   ],
-  "quando": "2027-01-03T15:00:00-03:00",
+  "quando": "2027-01-11T12:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1534,7 +2158,7 @@
   "collabs": [
    "lojadobebegoianesia"
   ],
-  "quando": "2027-01-03T18:00:00-03:00",
+  "quando": "2027-01-11T15:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1550,7 +2174,7 @@
   "collabs": [
    "goianesiaimportados"
   ],
-  "quando": "2027-01-03T20:00:00-03:00",
+  "quando": "2027-01-11T18:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1566,7 +2190,7 @@
   "collabs": [
    "socolchoes_goianesiago"
   ],
-  "quando": "2027-01-04T09:00:00-03:00",
+  "quando": "2027-01-11T20:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1582,7 +2206,7 @@
   "collabs": [
    "goias_tripas"
   ],
-  "quando": "2027-01-04T12:00:00-03:00",
+  "quando": "2027-01-12T09:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1598,7 +2222,7 @@
   "collabs": [
    "tratoresecia_"
   ],
-  "quando": "2027-01-04T15:00:00-03:00",
+  "quando": "2027-01-12T12:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1614,7 +2238,7 @@
   "collabs": [
    "miranda_ferragens"
   ],
-  "quando": "2027-01-04T18:00:00-03:00",
+  "quando": "2027-01-12T15:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1630,7 +2254,7 @@
   "collabs": [
    "shopdomarceneiro"
   ],
-  "quando": "2027-01-04T20:00:00-03:00",
+  "quando": "2027-01-12T18:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1646,7 +2270,7 @@
   "collabs": [
    "fermarcs.ferramentas"
   ],
-  "quando": "2027-01-05T09:00:00-03:00",
+  "quando": "2027-01-12T20:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1662,7 +2286,7 @@
   "collabs": [
    "eletraluz"
   ],
-  "quando": "2027-01-05T12:00:00-03:00",
+  "quando": "2027-01-13T09:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1678,7 +2302,7 @@
   "collabs": [
    "energizame"
   ],
-  "quando": "2027-01-05T15:00:00-03:00",
+  "quando": "2027-01-13T12:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1694,7 +2318,7 @@
   "collabs": [
    "lg_hidraulica"
   ],
-  "quando": "2027-01-05T18:00:00-03:00",
+  "quando": "2027-01-13T15:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1710,7 +2334,7 @@
   "collabs": [
    "arcoirismoveis"
   ],
-  "quando": "2027-01-05T20:00:00-03:00",
+  "quando": "2027-01-13T18:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1726,7 +2350,7 @@
   "collabs": [
    "msc_goianesia"
   ],
-  "quando": "2027-01-06T09:00:00-03:00",
+  "quando": "2027-01-13T20:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1742,7 +2366,7 @@
   "collabs": [
    "encantobot"
   ],
-  "quando": "2027-01-06T12:00:00-03:00",
+  "quando": "2027-01-14T09:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1758,7 +2382,7 @@
   "collabs": [
    "altatintas"
   ],
-  "quando": "2027-01-06T15:00:00-03:00",
+  "quando": "2027-01-14T12:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1774,7 +2398,7 @@
   "collabs": [
    "imperiodascores_goias"
   ],
-  "quando": "2027-01-06T18:00:00-03:00",
+  "quando": "2027-01-14T15:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1790,7 +2414,7 @@
   "collabs": [
    "casa.dosimportadoss"
   ],
-  "quando": "2027-01-06T20:00:00-03:00",
+  "quando": "2027-01-14T18:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1806,7 +2430,7 @@
   "collabs": [
    "priscillasantanabeauty"
   ],
-  "quando": "2027-01-07T09:00:00-03:00",
+  "quando": "2027-01-14T20:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1822,7 +2446,7 @@
   "collabs": [
    "studio.naiarasousa"
   ],
-  "quando": "2027-01-07T12:00:00-03:00",
+  "quando": "2027-01-15T09:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1838,7 +2462,7 @@
   "collabs": [
    "gabisantos_estetica"
   ],
-  "quando": "2027-01-07T15:00:00-03:00",
+  "quando": "2027-01-15T12:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1854,7 +2478,7 @@
   "collabs": [
    "rallygoianesia"
   ],
-  "quando": "2027-01-07T18:00:00-03:00",
+  "quando": "2027-01-15T15:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1870,7 +2494,7 @@
   "collabs": [
    "rastreamentodigitec"
   ],
-  "quando": "2027-01-07T20:00:00-03:00",
+  "quando": "2027-01-15T18:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1886,7 +2510,7 @@
   "collabs": [
    "scarpasrestaurante"
   ],
-  "quando": "2027-01-08T09:00:00-03:00",
+  "quando": "2027-01-15T20:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1902,7 +2526,7 @@
   "collabs": [
    "bomjesusveiculos"
   ],
-  "quando": "2027-01-08T12:00:00-03:00",
+  "quando": "2027-01-16T09:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1918,7 +2542,7 @@
   "collabs": [
    "mastermelgsia"
   ],
-  "quando": "2027-01-08T15:00:00-03:00",
+  "quando": "2027-01-16T12:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1934,7 +2558,7 @@
   "collabs": [
    "supermercadofavoritogoianesia"
   ],
-  "quando": "2027-01-08T18:00:00-03:00",
+  "quando": "2027-01-16T15:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1950,7 +2574,7 @@
   "collabs": [
    "geomapatopografia"
   ],
-  "quando": "2027-01-08T20:00:00-03:00",
+  "quando": "2027-01-16T18:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1966,7 +2590,7 @@
   "collabs": [
    "cdrtransportadora"
   ],
-  "quando": "2027-01-09T09:00:00-03:00",
+  "quando": "2027-01-16T20:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1982,7 +2606,7 @@
   "collabs": [
    "cr_videomk"
   ],
-  "quando": "2027-01-09T12:00:00-03:00",
+  "quando": "2027-01-17T09:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1998,7 +2622,7 @@
   "collabs": [
    "brunogesseirogaleguinho"
   ],
-  "quando": "2027-01-09T15:00:00-03:00",
+  "quando": "2027-01-17T12:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -2014,7 +2638,7 @@
   "collabs": [
    "jmflex_goianesia"
   ],
-  "quando": "2027-01-09T18:00:00-03:00",
+  "quando": "2027-01-17T15:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -2030,7 +2654,7 @@
   "collabs": [
    "agrimaquinasjm"
   ],
-  "quando": "2027-01-09T20:00:00-03:00",
+  "quando": "2027-01-17T18:00:00-03:00",
   "status": "pendente"
  }
 ]
