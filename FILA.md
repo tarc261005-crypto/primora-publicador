@@ -1,16 +1,12 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 28/12/2026 21:03 (horário de Brasília).
+Atualizado em 29/12/2026 00:12 (horário de Brasília).
 
 **60 agendados** · **65 publicados** · **0 com erro** · posts do feed garantidos até **sáb 09/01**
 
-## 👥 Seguir hoje (28/12)
+## 👥 Seguir hoje (29/12)
 
-Toque no @ e siga pela @primoradestaques:
-
-- [ ] [@bionetcomp](https://www.instagram.com/bionetcomp/) · BioNet Computadores · 16:55
-- [ ] [@arenaautomacao_gsia](https://www.instagram.com/arenaautomacao_gsia/) · Arena Automação · 18:00
-- [ ] [@autopecasdobil](https://www.instagram.com/autopecasdobil/) · Auto Peças do Bil · 20:00
+Nenhum post publicado hoje ainda.
 
 ## ⏳ Próximas publicações
 
