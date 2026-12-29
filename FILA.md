@@ -1,19 +1,20 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 29/12/2026 08:22 (horário de Brasília).
+Atualizado em 29/12/2026 13:46 (horário de Brasília).
 
-**99 agendados** · **65 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
+**97 agendados** · **67 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
 
 ## 👥 Seguir hoje (29/12)
 
-Nenhum post publicado hoje ainda.
+Toque no @ e siga pela @primoradestaques:
+
+- [ ] [@lucretebarbearia](https://www.instagram.com/lucretebarbearia/) · Lucrete Barbearia · 09:00
+- [ ] [@franciele_body_piercer](https://www.instagram.com/franciele_body_piercer/) · Franciele Carrilho Body Piercer · 12:00
 
 ## ⏳ Próximas publicações
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
-| ter 29/12 09:00 | post (carrossel) | Lucrete Barbearia | Goianésia - GO | ⏳ agendado |
-| ter 29/12 12:00 | post (carrossel) | Franciele Carrilho Body Piercer | Goianésia - GO | ⏳ agendado |
 | ter 29/12 15:00 | post (carrossel) | One Box | Goianésia - GO | ⏳ agendado |
 | ter 29/12 18:00 | post (carrossel) | Agrofazenda | Goianésia - GO | ⏳ agendado |
 | ter 29/12 20:00 | post (carrossel) | Black Prime Centro Automotivo | Goianésia - GO | ⏳ agendado |
@@ -116,6 +117,8 @@ Nenhum post publicado hoje ainda.
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
+| ter 29/12 12:00 | post (carrossel) | Franciele Carrilho Body Piercer | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhiie0GD27V/) |
+| ter 29/12 09:00 | post (carrossel) | Lucrete Barbearia | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhiicqqDGk1/) |
 | seg 28/12 20:00 | post (carrossel) | Auto Peças do Bil | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhgpjn6IZws/) |
 | seg 28/12 18:00 | post (carrossel) | Arena Automação | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhgeVxNjSzx/) |
 | seg 28/12 16:55 | post (carrossel) | BioNet Computadores | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhgXsAHl7zX/) |
@@ -130,5 +133,3 @@ Nenhum post publicado hoje ainda.
 | sex 20/11 09:00 | post (carrossel) | Inove Ambientes Planejados | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Df9mxSLCUMF/) |
 | qui 19/11 19:00 | post (carrossel) | Sarah Makeup Studio | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Df8MwZLk0v-/) |
 | qui 19/11 13:00 | post (carrossel) | Raílla Maquiadora | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Df7d4s9INAw/) |
-| qui 19/11 09:00 | post (carrossel) | Evillyn Make | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Df7Cr04jbQ9/) |
-| qua 18/11 19:00 | post (carrossel) | Nosso Cubinho Plus Size | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Df5oR9_Ca8j/) |
