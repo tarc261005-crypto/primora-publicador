@@ -1,8 +1,8 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 29/12/2026 16:05 (horário de Brasília).
+Atualizado em 29/12/2026 20:11 (horário de Brasília).
 
-**96 agendados** · **69 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
+**94 agendados** · **71 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
 
 ## 👥 Seguir hoje (29/12)
 
@@ -12,13 +12,13 @@ Toque no @ e siga pela @primoradestaques:
 - [ ] [@franciele_body_piercer](https://www.instagram.com/franciele_body_piercer/) · Franciele Carrilho Body Piercer · 12:00
 - [ ] [@oneboxoficial01](https://www.instagram.com/oneboxoficial01/) · One Box · 15:00
 - [ ] [@studiosaohryferraz](https://www.instagram.com/studiosaohryferraz/) · Studio Saohry Ferraz · 15:50
+- [ ] [@agrofazenda](https://www.instagram.com/agrofazenda/) · Agrofazenda · 18:00
+- [ ] [@blackprimeacessorios](https://www.instagram.com/blackprimeacessorios/) · Black Prime Centro Automotivo · 20:00
 
 ## ⏳ Próximas publicações
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
-| ter 29/12 18:00 | post (carrossel) | Agrofazenda | Goianésia - GO | ⏳ agendado |
-| ter 29/12 20:00 | post (carrossel) | Black Prime Centro Automotivo | Goianésia - GO | ⏳ agendado |
 | qua 30/12 09:00 | post (carrossel) | Leila Assessoria e Cerimonial | Goianésia - GO | ⏳ agendado |
 | qua 30/12 12:00 | post (carrossel) | BM Estética + Laser | Goianésia - GO | ⏳ agendado |
 | qua 30/12 15:00 | post (carrossel) | Taís Moura | Jataí - GO | ⏳ agendado |
@@ -118,6 +118,8 @@ Toque no @ e siga pela @primoradestaques:
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
+| ter 29/12 20:00 | post (carrossel) | Black Prime Centro Automotivo | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhjOmJIDIi-/) |
+| ter 29/12 18:00 | post (carrossel) | Agrofazenda | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhjOjrBjIBj/) |
 | ter 29/12 15:50 | post (carrossel) | Studio Saohry Ferraz | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhiw7fuj99N/) |
 | ter 29/12 15:00 | post (carrossel) | One Box | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhiwT4al-9u/) |
 | ter 29/12 12:00 | post (carrossel) | Franciele Carrilho Body Piercer | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhiie0GD27V/) |
@@ -132,5 +134,3 @@ Toque no @ e siga pela @primoradestaques:
 | sáb 21/11 13:00 | post (carrossel) | Ana Carolina Irineu | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/DgAs2AiIWg8/) |
 | sáb 21/11 09:00 | post (carrossel) | CA Motos Elétricas | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/DgASMmwCeJ2/) |
 | sex 20/11 19:00 | post (carrossel) | KM Nails Designer | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Df-xW2Al-lL/) |
-| sex 20/11 13:00 | post (carrossel) | Jermayne Nails Designer | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Df-JTZIG2ZE/) |
-| sex 20/11 09:00 | post (carrossel) | Inove Ambientes Planejados | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Df9mxSLCUMF/) |
