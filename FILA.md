@@ -1,8 +1,8 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 29/12/2026 15:47 (horário de Brasília).
+Atualizado em 29/12/2026 15:51 (horário de Brasília).
 
-**96 agendados** · **68 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
+**97 agendados** · **68 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
 
 ## 👥 Seguir hoje (29/12)
 
@@ -16,6 +16,7 @@ Toque no @ e siga pela @primoradestaques:
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
+| ter 29/12 15:50 | post (carrossel) | Studio Saohry Ferraz | Goianésia - GO | ⏳ agendado |
 | ter 29/12 18:00 | post (carrossel) | Agrofazenda | Goianésia - GO | ⏳ agendado |
 | ter 29/12 20:00 | post (carrossel) | Black Prime Centro Automotivo | Goianésia - GO | ⏳ agendado |
 | qua 30/12 09:00 | post (carrossel) | Leila Assessoria e Cerimonial | Goianésia - GO | ⏳ agendado |

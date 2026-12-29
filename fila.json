@@ -2665,5 +2665,21 @@
   ],
   "quando": "2027-01-17T18:00:00-03:00",
   "status": "pendente"
+ },
+ {
+  "id": "feed-studio-saohry-ferraz-goianesia",
+  "tipo": "carrossel",
+  "cidade": "Goianésia - GO",
+  "empresa": "Studio Saohry Ferraz",
+  "imagens": [
+   "midia/goianesia/feed/studio-saohry-ferraz-goianesia-1.jpg",
+   "midia/goianesia/feed/studio-saohry-ferraz-goianesia-2.jpg"
+  ],
+  "legenda": "Parabéns, Studio Saohry Ferraz! 🏆\n\n@studiosaohryferraz é Destaque do Ano 2026 em Goianésia-GO, na categoria Nail designer.\n\nQuem é de Goianésia já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Goianesia #Primora",
+  "collabs": [
+   "studiosaohryferraz"
+  ],
+  "quando": "2026-12-29T15:50:00-03:00",
+  "status": "pendente"
  }
 ]
