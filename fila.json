@@ -1442,22 +1442,6 @@
   "status": "pendente"
  },
  {
-  "id": "feed-bruno-gesseiro-goianesia",
-  "tipo": "carrossel",
-  "cidade": "Goianésia - GO",
-  "empresa": "Bruno Gesseiro",
-  "imagens": [
-   "midia/goianesia/feed/bruno-gesseiro-goianesia-1.jpg",
-   "midia/goianesia/feed/bruno-gesseiro-goianesia-2.jpg"
-  ],
-  "legenda": "Parabéns, Bruno Gesseiro! 🏆\n\n@brunogesseirogaleguinho é Destaque do Ano 2026 em Goianésia-GO, na categoria Gesseiro.\n\nQuem é de Goianésia já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Goianesia #Primora",
-  "collabs": [
-   "brunogesseirogaleguinho"
-  ],
-  "quando": "2027-01-02T18:00:00-03:00",
-  "status": "pendente"
- },
- {
   "id": "feed-mercadinho-do-vale-goianesia",
   "tipo": "carrossel",
   "cidade": "Goianésia - GO",
@@ -1470,7 +1454,7 @@
   "collabs": [
    "mercadinhodovale29"
   ],
-  "quando": "2027-01-02T20:00:00-03:00",
+  "quando": "2027-01-02T18:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1486,7 +1470,7 @@
   "collabs": [
    "goiatubahotel"
   ],
-  "quando": "2027-01-03T09:00:00-03:00",
+  "quando": "2027-01-02T20:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1502,7 +1486,7 @@
   "collabs": [
    "saolucasgoianesia"
   ],
-  "quando": "2027-01-03T12:00:00-03:00",
+  "quando": "2027-01-03T09:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1518,7 +1502,7 @@
   "collabs": [
    "lanchonete_nachapa"
   ],
-  "quando": "2027-01-03T15:00:00-03:00",
+  "quando": "2027-01-03T12:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1534,7 +1518,7 @@
   "collabs": [
    "lucsports7"
   ],
-  "quando": "2027-01-03T18:00:00-03:00",
+  "quando": "2027-01-03T15:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1550,7 +1534,7 @@
   "collabs": [
    "lojadobebegoianesia"
   ],
-  "quando": "2027-01-03T20:00:00-03:00",
+  "quando": "2027-01-03T18:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1566,23 +1550,7 @@
   "collabs": [
    "goianesiaimportados"
   ],
-  "quando": "2027-01-04T09:00:00-03:00",
-  "status": "pendente"
- },
- {
-  "id": "feed-jm-flex-colchoes-goianesia",
-  "tipo": "carrossel",
-  "cidade": "Goianésia - GO",
-  "empresa": "JM Flex Colchões",
-  "imagens": [
-   "midia/goianesia/feed/jm-flex-colchoes-goianesia-1.jpg",
-   "midia/goianesia/feed/jm-flex-colchoes-goianesia-2.jpg"
-  ],
-  "legenda": "Parabéns, JM Flex Colchões! 🏆\n\n@jmflex_goianesia é Destaque do Ano 2026 em Goianésia-GO, na categoria Loja de colchões.\n\nQuem é de Goianésia já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Goianesia #Primora",
-  "collabs": [
-   "jmflex_goianesia"
-  ],
-  "quando": "2027-01-04T12:00:00-03:00",
+  "quando": "2027-01-03T20:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1598,7 +1566,7 @@
   "collabs": [
    "socolchoes_goianesiago"
   ],
-  "quando": "2027-01-04T15:00:00-03:00",
+  "quando": "2027-01-04T09:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1614,23 +1582,7 @@
   "collabs": [
    "goias_tripas"
   ],
-  "quando": "2027-01-04T18:00:00-03:00",
-  "status": "pendente"
- },
- {
-  "id": "feed-compra-certa-goianesia",
-  "tipo": "carrossel",
-  "cidade": "Goianésia - GO",
-  "empresa": "Compra Certa Goianésia",
-  "imagens": [
-   "midia/goianesia/feed/compra-certa-goianesia-1.jpg",
-   "midia/goianesia/feed/compra-certa-goianesia-2.jpg"
-  ],
-  "legenda": "Parabéns, Compra Certa Goianésia! 🏆\n\n@agrimaquinasjm é Destaque do Ano 2026 em Goianésia-GO, na categoria Loja de equipamentos agrícolas.\n\nQuem é de Goianésia já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Goianesia #Primora",
-  "collabs": [
-   "agrimaquinasjm"
-  ],
-  "quando": "2027-01-04T20:00:00-03:00",
+  "quando": "2027-01-04T12:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1646,7 +1598,7 @@
   "collabs": [
    "tratoresecia_"
   ],
-  "quando": "2027-01-05T09:00:00-03:00",
+  "quando": "2027-01-04T15:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1662,7 +1614,7 @@
   "collabs": [
    "miranda_ferragens"
   ],
-  "quando": "2027-01-05T12:00:00-03:00",
+  "quando": "2027-01-04T18:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1678,7 +1630,7 @@
   "collabs": [
    "shopdomarceneiro"
   ],
-  "quando": "2027-01-05T15:00:00-03:00",
+  "quando": "2027-01-04T20:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1694,7 +1646,7 @@
   "collabs": [
    "fermarcs.ferramentas"
   ],
-  "quando": "2027-01-05T18:00:00-03:00",
+  "quando": "2027-01-05T09:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1710,7 +1662,7 @@
   "collabs": [
    "eletraluz"
   ],
-  "quando": "2027-01-05T20:00:00-03:00",
+  "quando": "2027-01-05T12:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1726,7 +1678,7 @@
   "collabs": [
    "energizame"
   ],
-  "quando": "2027-01-06T09:00:00-03:00",
+  "quando": "2027-01-05T15:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1742,7 +1694,7 @@
   "collabs": [
    "lg_hidraulica"
   ],
-  "quando": "2027-01-06T12:00:00-03:00",
+  "quando": "2027-01-05T18:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1758,7 +1710,7 @@
   "collabs": [
    "arcoirismoveis"
   ],
-  "quando": "2027-01-06T15:00:00-03:00",
+  "quando": "2027-01-05T20:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1774,7 +1726,7 @@
   "collabs": [
    "msc_goianesia"
   ],
-  "quando": "2027-01-06T18:00:00-03:00",
+  "quando": "2027-01-06T09:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1790,7 +1742,7 @@
   "collabs": [
    "encantobot"
   ],
-  "quando": "2027-01-06T20:00:00-03:00",
+  "quando": "2027-01-06T12:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1806,7 +1758,7 @@
   "collabs": [
    "altatintas"
   ],
-  "quando": "2027-01-07T09:00:00-03:00",
+  "quando": "2027-01-06T15:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1822,7 +1774,7 @@
   "collabs": [
    "imperiodascores_goias"
   ],
-  "quando": "2027-01-07T12:00:00-03:00",
+  "quando": "2027-01-06T18:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1838,7 +1790,7 @@
   "collabs": [
    "casa.dosimportadoss"
   ],
-  "quando": "2027-01-07T15:00:00-03:00",
+  "quando": "2027-01-06T20:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1854,7 +1806,7 @@
   "collabs": [
    "priscillasantanabeauty"
   ],
-  "quando": "2027-01-07T18:00:00-03:00",
+  "quando": "2027-01-07T09:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1870,7 +1822,7 @@
   "collabs": [
    "studio.naiarasousa"
   ],
-  "quando": "2027-01-07T20:00:00-03:00",
+  "quando": "2027-01-07T12:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1886,7 +1838,7 @@
   "collabs": [
    "gabisantos_estetica"
   ],
-  "quando": "2027-01-08T09:00:00-03:00",
+  "quando": "2027-01-07T15:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1902,7 +1854,7 @@
   "collabs": [
    "rallygoianesia"
   ],
-  "quando": "2027-01-08T12:00:00-03:00",
+  "quando": "2027-01-07T18:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1918,7 +1870,7 @@
   "collabs": [
    "rastreamentodigitec"
   ],
-  "quando": "2027-01-08T15:00:00-03:00",
+  "quando": "2027-01-07T20:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1934,7 +1886,7 @@
   "collabs": [
    "scarpasrestaurante"
   ],
-  "quando": "2027-01-08T18:00:00-03:00",
+  "quando": "2027-01-08T09:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1950,7 +1902,7 @@
   "collabs": [
    "bomjesusveiculos"
   ],
-  "quando": "2027-01-08T20:00:00-03:00",
+  "quando": "2027-01-08T12:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1966,7 +1918,7 @@
   "collabs": [
    "mastermelgsia"
   ],
-  "quando": "2027-01-09T09:00:00-03:00",
+  "quando": "2027-01-08T15:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1982,7 +1934,7 @@
   "collabs": [
    "supermercadofavoritogoianesia"
   ],
-  "quando": "2027-01-09T12:00:00-03:00",
+  "quando": "2027-01-08T18:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -1998,7 +1950,7 @@
   "collabs": [
    "geomapatopografia"
   ],
-  "quando": "2027-01-09T15:00:00-03:00",
+  "quando": "2027-01-08T20:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -2014,7 +1966,7 @@
   "collabs": [
    "cdrtransportadora"
   ],
-  "quando": "2027-01-09T18:00:00-03:00",
+  "quando": "2027-01-09T09:00:00-03:00",
   "status": "pendente"
  },
  {
@@ -2029,6 +1981,54 @@
   "legenda": "Parabéns, CR Videomaker! 🏆\n\n@cr_videomk é Destaque do Ano 2026 em Goianésia-GO, na categoria Videomaker.\n\nQuem é de Goianésia já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Goianesia #Primora",
   "collabs": [
    "cr_videomk"
+  ],
+  "quando": "2027-01-09T12:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-bruno-gesseiro-goianesia",
+  "tipo": "carrossel",
+  "cidade": "Goianésia - GO",
+  "empresa": "Bruno Gesseiro",
+  "imagens": [
+   "midia/goianesia/feed/bruno-gesseiro-goianesia-1.jpg",
+   "midia/goianesia/feed/bruno-gesseiro-goianesia-2.jpg"
+  ],
+  "legenda": "Parabéns, Bruno Gesseiro! 🏆\n\n@brunogesseirogaleguinho é Destaque do Ano 2026 em Goianésia-GO, na categoria Gesseiro.\n\nQuem é de Goianésia já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Goianesia #Primora",
+  "collabs": [
+   "brunogesseirogaleguinho"
+  ],
+  "quando": "2027-01-09T15:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-jm-flex-colchoes-goianesia",
+  "tipo": "carrossel",
+  "cidade": "Goianésia - GO",
+  "empresa": "JM Flex Colchões",
+  "imagens": [
+   "midia/goianesia/feed/jm-flex-colchoes-goianesia-1.jpg",
+   "midia/goianesia/feed/jm-flex-colchoes-goianesia-2.jpg"
+  ],
+  "legenda": "Parabéns, JM Flex Colchões! 🏆\n\n@jmflex_goianesia é Destaque do Ano 2026 em Goianésia-GO, na categoria Loja de colchões.\n\nQuem é de Goianésia já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Goianesia #Primora",
+  "collabs": [
+   "jmflex_goianesia"
+  ],
+  "quando": "2027-01-09T18:00:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "feed-compra-certa-goianesia",
+  "tipo": "carrossel",
+  "cidade": "Goianésia - GO",
+  "empresa": "Compra Certa Goianésia",
+  "imagens": [
+   "midia/goianesia/feed/compra-certa-goianesia-1.jpg",
+   "midia/goianesia/feed/compra-certa-goianesia-2.jpg"
+  ],
+  "legenda": "Parabéns, Compra Certa Goianésia! 🏆\n\n@agrimaquinasjm é Destaque do Ano 2026 em Goianésia-GO, na categoria Loja de equipamentos agrícolas.\n\nQuem é de Goianésia já sabe onde encontrar: passa lá no perfil e conhece o trabalho.\n\nSeleção da equipe Primora entre negócios da cidade com Instagram ativo em 2026.\nRealização: @primoradestaques\n\n#DestaqueDoAno2026 #Goianesia #Primora",
+  "collabs": [
+   "agrimaquinasjm"
   ],
   "quando": "2027-01-09T20:00:00-03:00",
   "status": "pendente"

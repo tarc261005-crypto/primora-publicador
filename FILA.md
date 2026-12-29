@@ -1,6 +1,6 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 28/12/2026 20:09 (horário de Brasília).
+Atualizado em 28/12/2026 21:03 (horário de Brasília).
 
 **60 agendados** · **65 publicados** · **0 com erro** · posts do feed garantidos até **sáb 09/01**
 
@@ -39,43 +39,43 @@ Toque no @ e siga pela @primoradestaques:
 | sáb 02/01 09:00 | post (carrossel) | Micaele Moraes | Goianésia - GO | ⏳ agendado |
 | sáb 02/01 12:00 | post (carrossel) | Luana Martins Fono | Goianésia - GO | ⏳ agendado |
 | sáb 02/01 15:00 | post (carrossel) | Ercília Fotografia | Goianésia - GO | ⏳ agendado |
-| sáb 02/01 18:00 | post (carrossel) | Bruno Gesseiro | Goianésia - GO | ⏳ agendado |
-| sáb 02/01 20:00 | post (carrossel) | Mercadinho do Vale | Goianésia - GO | ⏳ agendado |
-| dom 03/01 09:00 | post (carrossel) | Goiatuba Hotel | Goianésia - GO | ⏳ agendado |
-| dom 03/01 12:00 | post (carrossel) | Laboratório São Lucas | Goianésia - GO | ⏳ agendado |
-| dom 03/01 15:00 | post (carrossel) | NaChapa Lanchonete | Goianésia - GO | ⏳ agendado |
-| dom 03/01 18:00 | post (carrossel) | Luc Sports | Goianésia - GO | ⏳ agendado |
-| dom 03/01 20:00 | post (carrossel) | Loja do Bebê | Goianésia - GO | ⏳ agendado |
-| seg 04/01 09:00 | post (carrossel) | Goianésia Importados | Goianésia - GO | ⏳ agendado |
-| seg 04/01 12:00 | post (carrossel) | JM Flex Colchões | Goianésia - GO | ⏳ agendado |
-| seg 04/01 15:00 | post (carrossel) | Só Colchões | Goianésia - GO | ⏳ agendado |
-| seg 04/01 18:00 | post (carrossel) | Goiás Tripas | Goianésia - GO | ⏳ agendado |
-| seg 04/01 20:00 | post (carrossel) | Compra Certa Goianésia | Goianésia - GO | ⏳ agendado |
-| ter 05/01 09:00 | post (carrossel) | Tratores e Cia | Goianésia - GO | ⏳ agendado |
-| ter 05/01 12:00 | post (carrossel) | Miranda Ferragens | Goianésia - GO | ⏳ agendado |
-| ter 05/01 15:00 | post (carrossel) | Shop do Marceneiro | Goianésia - GO | ⏳ agendado |
-| ter 05/01 18:00 | post (carrossel) | Fermarcs Ferramentas | Goianésia - GO | ⏳ agendado |
-| ter 05/01 20:00 | post (carrossel) | Eletraluz | Goianésia - GO | ⏳ agendado |
-| qua 06/01 09:00 | post (carrossel) | Energiza Materiais Elétricos | Goianésia - GO | ⏳ agendado |
-| qua 06/01 12:00 | post (carrossel) | LG Hidráulica | Goianésia - GO | ⏳ agendado |
-| qua 06/01 15:00 | post (carrossel) | Arco Íris Móveis | Goianésia - GO | ⏳ agendado |
-| qua 06/01 18:00 | post (carrossel) | MSC Pneus | Goianésia - GO | ⏳ agendado |
-| qua 06/01 20:00 | post (carrossel) | Encanto Boutique | Goianésia - GO | ⏳ agendado |
-| qui 07/01 09:00 | post (carrossel) | Alta Tintas | Goianésia - GO | ⏳ agendado |
-| qui 07/01 12:00 | post (carrossel) | Império das Cores | Goianésia - GO | ⏳ agendado |
-| qui 07/01 15:00 | post (carrossel) | Casa dos Importados | Goianésia - GO | ⏳ agendado |
-| qui 07/01 18:00 | post (carrossel) | Priscila Santana Beauty | Goianésia - GO | ⏳ agendado |
-| qui 07/01 20:00 | post (carrossel) | Studio Naiara Sousa | Goianésia - GO | ⏳ agendado |
-| sex 08/01 09:00 | post (carrossel) | Studio Gabriela Santos | Goianésia - GO | ⏳ agendado |
-| sex 08/01 12:00 | post (carrossel) | Rally Motos | Goianésia - GO | ⏳ agendado |
-| sex 08/01 15:00 | post (carrossel) | Digitec Rastreamento | Goianésia - GO | ⏳ agendado |
-| sex 08/01 18:00 | post (carrossel) | Scarpas Restaurante | Goianésia - GO | ⏳ agendado |
-| sex 08/01 20:00 | post (carrossel) | Bom Jesus Veículos | Goianésia - GO | ⏳ agendado |
-| sáb 09/01 09:00 | post (carrossel) | Sorveteria Master Mel | Goianésia - GO | ⏳ agendado |
-| sáb 09/01 12:00 | post (carrossel) | Supermercado Favorito | Goianésia - GO | ⏳ agendado |
-| sáb 09/01 15:00 | post (carrossel) | Geo-Mapa Topografia | Goianésia - GO | ⏳ agendado |
-| sáb 09/01 18:00 | post (carrossel) | CDR Transportadora | Goianésia - GO | ⏳ agendado |
-| sáb 09/01 20:00 | post (carrossel) | CR Videomaker | Goianésia - GO | ⏳ agendado |
+| sáb 02/01 18:00 | post (carrossel) | Mercadinho do Vale | Goianésia - GO | ⏳ agendado |
+| sáb 02/01 20:00 | post (carrossel) | Goiatuba Hotel | Goianésia - GO | ⏳ agendado |
+| dom 03/01 09:00 | post (carrossel) | Laboratório São Lucas | Goianésia - GO | ⏳ agendado |
+| dom 03/01 12:00 | post (carrossel) | NaChapa Lanchonete | Goianésia - GO | ⏳ agendado |
+| dom 03/01 15:00 | post (carrossel) | Luc Sports | Goianésia - GO | ⏳ agendado |
+| dom 03/01 18:00 | post (carrossel) | Loja do Bebê | Goianésia - GO | ⏳ agendado |
+| dom 03/01 20:00 | post (carrossel) | Goianésia Importados | Goianésia - GO | ⏳ agendado |
+| seg 04/01 09:00 | post (carrossel) | Só Colchões | Goianésia - GO | ⏳ agendado |
+| seg 04/01 12:00 | post (carrossel) | Goiás Tripas | Goianésia - GO | ⏳ agendado |
+| seg 04/01 15:00 | post (carrossel) | Tratores e Cia | Goianésia - GO | ⏳ agendado |
+| seg 04/01 18:00 | post (carrossel) | Miranda Ferragens | Goianésia - GO | ⏳ agendado |
+| seg 04/01 20:00 | post (carrossel) | Shop do Marceneiro | Goianésia - GO | ⏳ agendado |
+| ter 05/01 09:00 | post (carrossel) | Fermarcs Ferramentas | Goianésia - GO | ⏳ agendado |
+| ter 05/01 12:00 | post (carrossel) | Eletraluz | Goianésia - GO | ⏳ agendado |
+| ter 05/01 15:00 | post (carrossel) | Energiza Materiais Elétricos | Goianésia - GO | ⏳ agendado |
+| ter 05/01 18:00 | post (carrossel) | LG Hidráulica | Goianésia - GO | ⏳ agendado |
+| ter 05/01 20:00 | post (carrossel) | Arco Íris Móveis | Goianésia - GO | ⏳ agendado |
+| qua 06/01 09:00 | post (carrossel) | MSC Pneus | Goianésia - GO | ⏳ agendado |
+| qua 06/01 12:00 | post (carrossel) | Encanto Boutique | Goianésia - GO | ⏳ agendado |
+| qua 06/01 15:00 | post (carrossel) | Alta Tintas | Goianésia - GO | ⏳ agendado |
+| qua 06/01 18:00 | post (carrossel) | Império das Cores | Goianésia - GO | ⏳ agendado |
+| qua 06/01 20:00 | post (carrossel) | Casa dos Importados | Goianésia - GO | ⏳ agendado |
+| qui 07/01 09:00 | post (carrossel) | Priscila Santana Beauty | Goianésia - GO | ⏳ agendado |
+| qui 07/01 12:00 | post (carrossel) | Studio Naiara Sousa | Goianésia - GO | ⏳ agendado |
+| qui 07/01 15:00 | post (carrossel) | Studio Gabriela Santos | Goianésia - GO | ⏳ agendado |
+| qui 07/01 18:00 | post (carrossel) | Rally Motos | Goianésia - GO | ⏳ agendado |
+| qui 07/01 20:00 | post (carrossel) | Digitec Rastreamento | Goianésia - GO | ⏳ agendado |
+| sex 08/01 09:00 | post (carrossel) | Scarpas Restaurante | Goianésia - GO | ⏳ agendado |
+| sex 08/01 12:00 | post (carrossel) | Bom Jesus Veículos | Goianésia - GO | ⏳ agendado |
+| sex 08/01 15:00 | post (carrossel) | Sorveteria Master Mel | Goianésia - GO | ⏳ agendado |
+| sex 08/01 18:00 | post (carrossel) | Supermercado Favorito | Goianésia - GO | ⏳ agendado |
+| sex 08/01 20:00 | post (carrossel) | Geo-Mapa Topografia | Goianésia - GO | ⏳ agendado |
+| sáb 09/01 09:00 | post (carrossel) | CDR Transportadora | Goianésia - GO | ⏳ agendado |
+| sáb 09/01 12:00 | post (carrossel) | CR Videomaker | Goianésia - GO | ⏳ agendado |
+| sáb 09/01 15:00 | post (carrossel) | Bruno Gesseiro | Goianésia - GO | ⏳ agendado |
+| sáb 09/01 18:00 | post (carrossel) | JM Flex Colchões | Goianésia - GO | ⏳ agendado |
+| sáb 09/01 20:00 | post (carrossel) | Compra Certa Goianésia | Goianésia - GO | ⏳ agendado |
 
 ## ✅ Últimas publicadas
 
