@@ -1,8 +1,8 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 30/12/2026 15:21 (horário de Brasília).
+Atualizado em 30/12/2026 20:19 (horário de Brasília).
 
-**91 agendados** · **74 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
+**89 agendados** · **76 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
 
 ## 👥 Seguir hoje (30/12)
 
@@ -11,13 +11,13 @@ Toque no @ e siga pela @primoradestaques:
 - [ ] [@leila.assessora](https://www.instagram.com/leila.assessora/) · Leila Assessoria e Cerimonial · 09:00
 - [ ] [@bmesteticaoficial](https://www.instagram.com/bmesteticaoficial/) · BM Estética + Laser · 12:00
 - [ ] [@taismouranail](https://www.instagram.com/taismouranail/) · Taís Moura · 15:00
+- [ ] [@janainalashdesigner_jataigo](https://www.instagram.com/janainalashdesigner_jataigo/) · Janaina Oliveira · 18:00
+- [ ] [@marias_studio_](https://www.instagram.com/marias_studio_/) · Marias Studio · 20:00
 
 ## ⏳ Próximas publicações
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
-| qua 30/12 18:00 | post (carrossel) | Janaina Oliveira | Jataí - GO | ⏳ agendado |
-| qua 30/12 20:00 | post (carrossel) | Marias Studio | Jataí - GO | ⏳ agendado |
 | qui 31/12 09:00 | post (carrossel) | Janaina Silva Massoterapia | Jataí - GO | ⏳ agendado |
 | qui 31/12 12:00 | post (carrossel) | Bruna Rafaela Trancista | Jataí - GO | ⏳ agendado |
 | qui 31/12 15:00 | post (carrossel) | Paty Tattoo Estúdio | Jataí - GO | ⏳ agendado |
@@ -112,6 +112,8 @@ Toque no @ e siga pela @primoradestaques:
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
+| qua 30/12 20:00 | post (carrossel) | Marias Studio | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhl0SFQCQcA/) |
+| qua 30/12 18:00 | post (carrossel) | Janaina Oliveira | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhl0PKpCd4N/) |
 | qua 30/12 15:00 | post (carrossel) | Taís Moura | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhlSKj9DTAk/) |
 | qua 30/12 12:00 | post (carrossel) | BM Estética + Laser | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhk8hDhj5HC/) |
 | qua 30/12 09:00 | post (carrossel) | Leila Assessoria e Cerimonial | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhk8dCSjxxM/) |
@@ -126,5 +128,3 @@ Toque no @ e siga pela @primoradestaques:
 | seg 28/12 16:55 | post (carrossel) | BioNet Computadores | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhgXsAHl7zX/) |
 | ter 15/12 17:00 | story | 15 stories da lista de ganhadores | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/stories/primoradestaques/4052917904550794535) |
 | seg 23/11 15:29 | post (carrossel) | Encantare Decor (CLIENTE PAGO) | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/DgGBrnhidCk/) |
-| dom 22/11 09:00 | post (carrossel) | SG Beauty Salão | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/DgDj3R7if4-/) |
-| sáb 21/11 19:00 | post (carrossel) | Studio Jaque Vieira | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/DgBRWuTDfyx/) |
