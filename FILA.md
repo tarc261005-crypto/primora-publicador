@@ -1,19 +1,20 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 30/12/2026 04:13 (horário de Brasília).
+Atualizado em 30/12/2026 12:12 (horário de Brasília).
 
-**94 agendados** · **71 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
+**92 agendados** · **73 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
 
 ## 👥 Seguir hoje (30/12)
 
-Nenhum post publicado hoje ainda.
+Toque no @ e siga pela @primoradestaques:
+
+- [ ] [@leila.assessora](https://www.instagram.com/leila.assessora/) · Leila Assessoria e Cerimonial · 09:00
+- [ ] [@bmesteticaoficial](https://www.instagram.com/bmesteticaoficial/) · BM Estética + Laser · 12:00
 
 ## ⏳ Próximas publicações
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
-| qua 30/12 09:00 | post (carrossel) | Leila Assessoria e Cerimonial | Goianésia - GO | ⏳ agendado |
-| qua 30/12 12:00 | post (carrossel) | BM Estética + Laser | Goianésia - GO | ⏳ agendado |
 | qua 30/12 15:00 | post (carrossel) | Taís Moura | Jataí - GO | ⏳ agendado |
 | qua 30/12 18:00 | post (carrossel) | Janaina Oliveira | Jataí - GO | ⏳ agendado |
 | qua 30/12 20:00 | post (carrossel) | Marias Studio | Jataí - GO | ⏳ agendado |
@@ -111,6 +112,8 @@ Nenhum post publicado hoje ainda.
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
+| qua 30/12 12:00 | post (carrossel) | BM Estética + Laser | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhk8hDhj5HC/) |
+| qua 30/12 09:00 | post (carrossel) | Leila Assessoria e Cerimonial | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhk8dCSjxxM/) |
 | ter 29/12 20:00 | post (carrossel) | Black Prime Centro Automotivo | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhjOmJIDIi-/) |
 | ter 29/12 18:00 | post (carrossel) | Agrofazenda | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhjOjrBjIBj/) |
 | ter 29/12 15:50 | post (carrossel) | Studio Saohry Ferraz | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhiw7fuj99N/) |
@@ -125,5 +128,3 @@ Nenhum post publicado hoje ainda.
 | dom 22/11 09:00 | post (carrossel) | SG Beauty Salão | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/DgDj3R7if4-/) |
 | sáb 21/11 19:00 | post (carrossel) | Studio Jaque Vieira | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/DgBRWuTDfyx/) |
 | sáb 21/11 13:00 | post (carrossel) | Ana Carolina Irineu | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/DgAs2AiIWg8/) |
-| sáb 21/11 09:00 | post (carrossel) | CA Motos Elétricas | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/DgASMmwCeJ2/) |
-| sex 20/11 19:00 | post (carrossel) | KM Nails Designer | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/Df-xW2Al-lL/) |
