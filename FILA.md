@@ -1,19 +1,12 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 29/12/2026 21:33 (horário de Brasília).
+Atualizado em 30/12/2026 04:13 (horário de Brasília).
 
 **94 agendados** · **71 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
 
-## 👥 Seguir hoje (29/12)
+## 👥 Seguir hoje (30/12)
 
-Toque no @ e siga pela @primoradestaques:
-
-- [ ] [@lucretebarbearia](https://www.instagram.com/lucretebarbearia/) · Lucrete Barbearia · 09:00
-- [ ] [@franciele_body_piercer](https://www.instagram.com/franciele_body_piercer/) · Franciele Carrilho Body Piercer · 12:00
-- [ ] [@oneboxoficial01](https://www.instagram.com/oneboxoficial01/) · One Box · 15:00
-- [ ] [@studiosaohryferraz](https://www.instagram.com/studiosaohryferraz/) · Studio Saohry Ferraz · 15:50
-- [ ] [@agrofazenda](https://www.instagram.com/agrofazenda/) · Agrofazenda · 18:00
-- [ ] [@blackprimeacessorios](https://www.instagram.com/blackprimeacessorios/) · Black Prime Centro Automotivo · 20:00
+Nenhum post publicado hoje ainda.
 
 ## ⏳ Próximas publicações
 
