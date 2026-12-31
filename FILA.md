@@ -1,8 +1,8 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 31/12/2026 14:24 (horário de Brasília).
+Atualizado em 31/12/2026 19:51 (horário de Brasília).
 
-**87 agendados** · **78 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
+**85 agendados** · **80 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
 
 ## 👥 Seguir hoje (31/12)
 
@@ -10,13 +10,13 @@ Toque no @ e siga pela @primoradestaques:
 
 - [ ] [@massoterapiajatai](https://www.instagram.com/massoterapiajatai/) · Janaina Silva Massoterapia · 09:00
 - [ ] [@brunarafaela_trancista](https://www.instagram.com/brunarafaela_trancista/) · Bruna Rafaela Trancista · 12:00
+- [ ] [@patytatooestudio1](https://www.instagram.com/patytatooestudio1/) · Paty Tattoo Estúdio · 15:00
+- [ ] [@maxburgerhamburgueriaartesanal](https://www.instagram.com/maxburgerhamburgueriaartesanal/) · Max Burger · 18:00
 
 ## ⏳ Próximas publicações
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
-| qui 31/12 15:00 | post (carrossel) | Paty Tattoo Estúdio | Jataí - GO | ⏳ agendado |
-| qui 31/12 18:00 | post (carrossel) | Max Burger | Jataí - GO | ⏳ agendado |
 | qui 31/12 20:00 | post (carrossel) | Bolos da Maria Lúcia | Jataí - GO | ⏳ agendado |
 | sex 01/01 09:00 | post (carrossel) | PATIsserie | Jataí - GO | ⏳ agendado |
 | sex 01/01 12:00 | post (carrossel) | Bar da Lena | Jataí - GO | ⏳ agendado |
@@ -107,6 +107,8 @@ Toque no @ e siga pela @primoradestaques:
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
+| qui 31/12 18:00 | post (carrossel) | Max Burger | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhoV4hbjfdx/) |
+| qui 31/12 15:00 | post (carrossel) | Paty Tattoo Estúdio | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhoV1FFDY7d/) |
 | qui 31/12 12:00 | post (carrossel) | Bruna Rafaela Trancista | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhnhO_ODKQS/) |
 | qui 31/12 09:00 | post (carrossel) | Janaina Silva Massoterapia | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhnhMw7jwaM/) |
 | qua 30/12 20:00 | post (carrossel) | Marias Studio | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhl0SFQCQcA/) |
@@ -123,4 +125,4 @@ Toque no @ e siga pela @primoradestaques:
 | seg 28/12 20:00 | post (carrossel) | Auto Peças do Bil | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhgpjn6IZws/) |
 | seg 28/12 18:00 | post (carrossel) | Arena Automação | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhgeVxNjSzx/) |
 | seg 28/12 16:55 | post (carrossel) | BioNet Computadores | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhgXsAHl7zX/) |
-| ter 15/12 17:00 | story | 14 stories da lista de ganhadores | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/stories/primoradestaques/4052917904550794535) |
+| ter 15/12 17:00 | story | 12 stories da lista de ganhadores | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/stories/primoradestaques/4052917904550794535) |
