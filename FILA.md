@@ -1,18 +1,12 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 30/12/2026 22:55 (horário de Brasília).
+Atualizado em 31/12/2026 06:19 (horário de Brasília).
 
 **89 agendados** · **76 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
 
-## 👥 Seguir hoje (30/12)
+## 👥 Seguir hoje (31/12)
 
-Toque no @ e siga pela @primoradestaques:
-
-- [ ] [@leila.assessora](https://www.instagram.com/leila.assessora/) · Leila Assessoria e Cerimonial · 09:00
-- [ ] [@bmesteticaoficial](https://www.instagram.com/bmesteticaoficial/) · BM Estética + Laser · 12:00
-- [ ] [@taismouranail](https://www.instagram.com/taismouranail/) · Taís Moura · 15:00
-- [ ] [@janainalashdesigner_jataigo](https://www.instagram.com/janainalashdesigner_jataigo/) · Janaina Oliveira · 18:00
-- [ ] [@marias_studio_](https://www.instagram.com/marias_studio_/) · Marias Studio · 20:00
+Nenhum post publicado hoje ainda.
 
 ## ⏳ Próximas publicações
 
