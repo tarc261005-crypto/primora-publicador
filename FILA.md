@@ -1,19 +1,20 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 31/12/2026 06:19 (horário de Brasília).
+Atualizado em 31/12/2026 12:11 (horário de Brasília).
 
-**89 agendados** · **76 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
+**87 agendados** · **78 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
 
 ## 👥 Seguir hoje (31/12)
 
-Nenhum post publicado hoje ainda.
+Toque no @ e siga pela @primoradestaques:
+
+- [ ] [@massoterapiajatai](https://www.instagram.com/massoterapiajatai/) · Janaina Silva Massoterapia · 09:00
+- [ ] [@brunarafaela_trancista](https://www.instagram.com/brunarafaela_trancista/) · Bruna Rafaela Trancista · 12:00
 
 ## ⏳ Próximas publicações
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
-| qui 31/12 09:00 | post (carrossel) | Janaina Silva Massoterapia | Jataí - GO | ⏳ agendado |
-| qui 31/12 12:00 | post (carrossel) | Bruna Rafaela Trancista | Jataí - GO | ⏳ agendado |
 | qui 31/12 15:00 | post (carrossel) | Paty Tattoo Estúdio | Jataí - GO | ⏳ agendado |
 | qui 31/12 18:00 | post (carrossel) | Max Burger | Jataí - GO | ⏳ agendado |
 | qui 31/12 20:00 | post (carrossel) | Bolos da Maria Lúcia | Jataí - GO | ⏳ agendado |
@@ -106,6 +107,8 @@ Nenhum post publicado hoje ainda.
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
+| qui 31/12 12:00 | post (carrossel) | Bruna Rafaela Trancista | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhnhO_ODKQS/) |
+| qui 31/12 09:00 | post (carrossel) | Janaina Silva Massoterapia | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhnhMw7jwaM/) |
 | qua 30/12 20:00 | post (carrossel) | Marias Studio | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhl0SFQCQcA/) |
 | qua 30/12 18:00 | post (carrossel) | Janaina Oliveira | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhl0PKpCd4N/) |
 | qua 30/12 15:00 | post (carrossel) | Taís Moura | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhlSKj9DTAk/) |
@@ -120,5 +123,4 @@ Nenhum post publicado hoje ainda.
 | seg 28/12 20:00 | post (carrossel) | Auto Peças do Bil | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhgpjn6IZws/) |
 | seg 28/12 18:00 | post (carrossel) | Arena Automação | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhgeVxNjSzx/) |
 | seg 28/12 16:55 | post (carrossel) | BioNet Computadores | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhgXsAHl7zX/) |
-| ter 15/12 17:00 | story | 15 stories da lista de ganhadores | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/stories/primoradestaques/4052917904550794535) |
-| seg 23/11 15:29 | post (carrossel) | Encantare Decor (CLIENTE PAGO) | Mineiros - GO | ✅ publicado · [ver](https://www.instagram.com/p/DgGBrnhidCk/) |
+| ter 15/12 17:00 | story | 14 stories da lista de ganhadores | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/stories/primoradestaques/4052917904550794535) |
