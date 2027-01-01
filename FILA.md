@@ -1,8 +1,8 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 01/01/2027 08:48 (horário de Brasília).
+Atualizado em 01/01/2027 11:39 (horário de Brasília).
 
-**84 agendados** · **81 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
+**110 agendados** · **81 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
 
 ## 👥 Seguir hoje (01/01)
 
@@ -13,6 +13,7 @@ Nenhum post publicado hoje ainda.
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
 | sex 01/01 09:00 | post (carrossel) | PATIsserie | Jataí - GO | ⏳ agendado |
+| sex 01/01 11:30 | story | 26 stories da lista de ganhadores | Jataí - GO | ⏳ agendado |
 | sex 01/01 12:00 | post (carrossel) | Bar da Lena | Jataí - GO | ⏳ agendado |
 | sex 01/01 15:00 | post (carrossel) | Empório Beer | Jataí - GO | ⏳ agendado |
 | sex 01/01 18:00 | post (carrossel) | Hortifruti Sabor da Terra | Jataí - GO | ⏳ agendado |
