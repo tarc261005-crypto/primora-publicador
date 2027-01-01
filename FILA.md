@@ -1,8 +1,8 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 01/01/2027 11:44 (horário de Brasília).
+Atualizado em 01/01/2027 11:49 (horário de Brasília).
 
-**90 agendados** · **101 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
+**83 agendados** · **108 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
 
 ## 👥 Seguir hoje (01/01)
 
@@ -14,7 +14,6 @@ Toque no @ e siga pela @primoradestaques:
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
-| sex 01/01 11:30 | story | 7 stories da lista de ganhadores | Itumbiara - GO | ⏳ agendado |
 | sex 01/01 12:00 | post (carrossel) | Bar da Lena | Jataí - GO | ⏳ agendado |
 | sex 01/01 15:00 | post (carrossel) | Empório Beer | Jataí - GO | ⏳ agendado |
 | sex 01/01 18:00 | post (carrossel) | Hortifruti Sabor da Terra | Jataí - GO | ⏳ agendado |
@@ -103,15 +102,8 @@ Toque no @ e siga pela @primoradestaques:
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
-| sex 01/01 11:30 | story | 19 stories da lista de ganhadores | Itumbiara - GO | ✅ publicado · [ver](https://www.instagram.com/stories/primoradestaques/4065074572998737731) |
+| sex 01/01 11:30 | story | 26 stories da lista de ganhadores | Itumbiara - GO | ✅ publicado · [ver](https://www.instagram.com/stories/primoradestaques/4065077188533605177) |
 | sex 01/01 09:00 | post (carrossel) | PATIsserie | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhqCfG3D_cy/) |
 | qui 31/12 20:00 | post (carrossel) | Bolos da Maria Lúcia | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhoYKBkDCuM/) |
 | qui 31/12 18:00 | post (carrossel) | Max Burger | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhoV4hbjfdx/) |
 | qui 31/12 15:00 | post (carrossel) | Paty Tattoo Estúdio | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhoV1FFDY7d/) |
-| qui 31/12 12:00 | post (carrossel) | Bruna Rafaela Trancista | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhnhO_ODKQS/) |
-| qui 31/12 09:00 | post (carrossel) | Janaina Silva Massoterapia | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhnhMw7jwaM/) |
-| qua 30/12 20:00 | post (carrossel) | Marias Studio | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhl0SFQCQcA/) |
-| qua 30/12 18:00 | post (carrossel) | Janaina Oliveira | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhl0PKpCd4N/) |
-| qua 30/12 15:00 | post (carrossel) | Taís Moura | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhlSKj9DTAk/) |
-| qua 30/12 12:00 | post (carrossel) | BM Estética + Laser | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhk8hDhj5HC/) |
-| qua 30/12 09:00 | post (carrossel) | Leila Assessoria e Cerimonial | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhk8dCSjxxM/) |

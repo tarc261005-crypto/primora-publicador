@@ -2980,7 +2980,10 @@
    "midia/itumbiara/stories/story-10.jpg"
   ],
   "quando": "2027-01-01T11:30:19-03:00",
-  "status": "pendente"
+  "status": "publicado",
+  "media_id": "17952030027388210",
+  "publicado_em": "2027-01-01T14:49:01+00:00",
+  "permalink": "https://www.instagram.com/stories/primoradestaques/4065076774278392204"
  },
  {
   "id": "story-itumbiara-story-11",
@@ -2990,7 +2993,10 @@
    "midia/itumbiara/stories/story-11.jpg"
   ],
   "quando": "2027-01-01T11:30:20-03:00",
-  "status": "pendente"
+  "status": "publicado",
+  "media_id": "18142220005788033",
+  "publicado_em": "2027-01-01T14:49:08+00:00",
+  "permalink": "https://www.instagram.com/stories/primoradestaques/4065076834357695086"
  },
  {
   "id": "story-itumbiara-story-12",
@@ -3000,7 +3006,10 @@
    "midia/itumbiara/stories/story-12.jpg"
   ],
   "quando": "2027-01-01T11:30:21-03:00",
-  "status": "pendente"
+  "status": "publicado",
+  "media_id": "17910952866353691",
+  "publicado_em": "2027-01-01T14:49:21+00:00",
+  "permalink": "https://www.instagram.com/stories/primoradestaques/4065076891727249535"
  },
  {
   "id": "story-itumbiara-story-13",
@@ -3010,7 +3019,10 @@
    "midia/itumbiara/stories/story-13.jpg"
   ],
   "quando": "2027-01-01T11:30:22-03:00",
-  "status": "pendente"
+  "status": "publicado",
+  "media_id": "18151286173579398",
+  "publicado_em": "2027-01-01T14:49:28+00:00",
+  "permalink": "https://www.instagram.com/stories/primoradestaques/4065076997173385909"
  },
  {
   "id": "story-itumbiara-story-14",
@@ -3020,7 +3032,10 @@
    "midia/itumbiara/stories/story-14.jpg"
   ],
   "quando": "2027-01-01T11:30:23-03:00",
-  "status": "pendente"
+  "status": "publicado",
+  "media_id": "17982284855938223",
+  "publicado_em": "2027-01-01T14:49:36+00:00",
+  "permalink": "https://www.instagram.com/stories/primoradestaques/4065077059197480684"
  },
  {
   "id": "story-itumbiara-story-15",
@@ -3030,7 +3045,10 @@
    "midia/itumbiara/stories/story-15.jpg"
   ],
   "quando": "2027-01-01T11:30:24-03:00",
-  "status": "pendente"
+  "status": "publicado",
+  "media_id": "18513864133111114",
+  "publicado_em": "2027-01-01T14:49:44+00:00",
+  "permalink": "https://www.instagram.com/stories/primoradestaques/4065077124275998252"
  },
  {
   "id": "story-itumbiara-story-16",
@@ -3040,6 +3058,9 @@
    "midia/itumbiara/stories/story-16.jpg"
   ],
   "quando": "2027-01-01T11:30:25-03:00",
-  "status": "pendente"
+  "status": "publicado",
+  "media_id": "18128926352059297",
+  "publicado_em": "2027-01-01T14:49:50+00:00",
+  "permalink": "https://www.instagram.com/stories/primoradestaques/4065077188533605177"
  }
 ]
