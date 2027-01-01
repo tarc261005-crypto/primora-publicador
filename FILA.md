@@ -1,8 +1,8 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 01/01/2027 12:11 (horário de Brasília).
+Atualizado em 01/01/2027 16:08 (horário de Brasília).
 
-**82 agendados** · **109 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
+**81 agendados** · **110 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
 
 ## 👥 Seguir hoje (01/01)
 
@@ -10,12 +10,12 @@ Toque no @ e siga pela @primoradestaques:
 
 - [ ] [@patisseriejatai](https://www.instagram.com/patisseriejatai/) · PATIsserie · 09:00
 - [ ] [@bardalena2026](https://www.instagram.com/bardalena2026/) · Bar da Lena · 12:00
+- [ ] [@convenienciaemporio_](https://www.instagram.com/convenienciaemporio_/) · Empório Beer · 15:00
 
 ## ⏳ Próximas publicações
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
-| sex 01/01 15:00 | post (carrossel) | Empório Beer | Jataí - GO | ⏳ agendado |
 | sex 01/01 18:00 | post (carrossel) | Hortifruti Sabor da Terra | Jataí - GO | ⏳ agendado |
 | sex 01/01 20:00 | post (carrossel) | Blitz Boutique | Jataí - GO | ⏳ agendado |
 | sáb 02/01 09:00 | post (carrossel) | Doll House Pet Spa | Itumbiara - GO | ⏳ agendado |
@@ -102,8 +102,8 @@ Toque no @ e siga pela @primoradestaques:
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
+| sex 01/01 15:00 | post (carrossel) | Empório Beer | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhqhKQwDTdo/) |
 | sex 01/01 12:00 | post (carrossel) | Bar da Lena | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhqF-P1Efv7/) |
 | sex 01/01 11:30 | story | 26 stories da lista de ganhadores | Itumbiara - GO | ✅ publicado · [ver](https://www.instagram.com/stories/primoradestaques/4065077188533605177) |
 | sex 01/01 09:00 | post (carrossel) | PATIsserie | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhqCfG3D_cy/) |
 | qui 31/12 20:00 | post (carrossel) | Bolos da Maria Lúcia | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhoYKBkDCuM/) |
-| qui 31/12 18:00 | post (carrossel) | Max Burger | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhoV4hbjfdx/) |
