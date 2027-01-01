@@ -1,18 +1,12 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 31/12/2026 20:11 (horário de Brasília).
+Atualizado em 01/01/2027 00:28 (horário de Brasília).
 
 **84 agendados** · **81 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
 
-## 👥 Seguir hoje (31/12)
+## 👥 Seguir hoje (01/01)
 
-Toque no @ e siga pela @primoradestaques:
-
-- [ ] [@massoterapiajatai](https://www.instagram.com/massoterapiajatai/) · Janaina Silva Massoterapia · 09:00
-- [ ] [@brunarafaela_trancista](https://www.instagram.com/brunarafaela_trancista/) · Bruna Rafaela Trancista · 12:00
-- [ ] [@patytatooestudio1](https://www.instagram.com/patytatooestudio1/) · Paty Tattoo Estúdio · 15:00
-- [ ] [@maxburgerhamburgueriaartesanal](https://www.instagram.com/maxburgerhamburgueriaartesanal/) · Max Burger · 18:00
-- [ ] [@maria.lucia.bolos](https://www.instagram.com/maria.lucia.bolos/) · Bolos da Maria Lúcia · 20:00
+Nenhum post publicado hoje ainda.
 
 ## ⏳ Próximas publicações
 
