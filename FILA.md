@@ -1,19 +1,20 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 01/01/2027 11:39 (horário de Brasília).
+Atualizado em 01/01/2027 11:44 (horário de Brasília).
 
-**110 agendados** · **81 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
+**90 agendados** · **101 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
 
 ## 👥 Seguir hoje (01/01)
 
-Nenhum post publicado hoje ainda.
+Toque no @ e siga pela @primoradestaques:
+
+- [ ] [@patisseriejatai](https://www.instagram.com/patisseriejatai/) · PATIsserie · 09:00
 
 ## ⏳ Próximas publicações
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
-| sex 01/01 09:00 | post (carrossel) | PATIsserie | Jataí - GO | ⏳ agendado |
-| sex 01/01 11:30 | story | 26 stories da lista de ganhadores | Jataí - GO | ⏳ agendado |
+| sex 01/01 11:30 | story | 7 stories da lista de ganhadores | Itumbiara - GO | ⏳ agendado |
 | sex 01/01 12:00 | post (carrossel) | Bar da Lena | Jataí - GO | ⏳ agendado |
 | sex 01/01 15:00 | post (carrossel) | Empório Beer | Jataí - GO | ⏳ agendado |
 | sex 01/01 18:00 | post (carrossel) | Hortifruti Sabor da Terra | Jataí - GO | ⏳ agendado |
@@ -102,6 +103,8 @@ Nenhum post publicado hoje ainda.
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
+| sex 01/01 11:30 | story | 19 stories da lista de ganhadores | Itumbiara - GO | ✅ publicado · [ver](https://www.instagram.com/stories/primoradestaques/4065074572998737731) |
+| sex 01/01 09:00 | post (carrossel) | PATIsserie | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhqCfG3D_cy/) |
 | qui 31/12 20:00 | post (carrossel) | Bolos da Maria Lúcia | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhoYKBkDCuM/) |
 | qui 31/12 18:00 | post (carrossel) | Max Burger | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhoV4hbjfdx/) |
 | qui 31/12 15:00 | post (carrossel) | Paty Tattoo Estúdio | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhoV1FFDY7d/) |
@@ -112,13 +115,3 @@ Nenhum post publicado hoje ainda.
 | qua 30/12 15:00 | post (carrossel) | Taís Moura | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhlSKj9DTAk/) |
 | qua 30/12 12:00 | post (carrossel) | BM Estética + Laser | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhk8hDhj5HC/) |
 | qua 30/12 09:00 | post (carrossel) | Leila Assessoria e Cerimonial | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhk8dCSjxxM/) |
-| ter 29/12 20:00 | post (carrossel) | Black Prime Centro Automotivo | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhjOmJIDIi-/) |
-| ter 29/12 18:00 | post (carrossel) | Agrofazenda | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhjOjrBjIBj/) |
-| ter 29/12 15:50 | post (carrossel) | Studio Saohry Ferraz | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhiw7fuj99N/) |
-| ter 29/12 15:00 | post (carrossel) | One Box | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhiwT4al-9u/) |
-| ter 29/12 12:00 | post (carrossel) | Franciele Carrilho Body Piercer | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhiie0GD27V/) |
-| ter 29/12 09:00 | post (carrossel) | Lucrete Barbearia | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhiicqqDGk1/) |
-| seg 28/12 20:00 | post (carrossel) | Auto Peças do Bil | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhgpjn6IZws/) |
-| seg 28/12 18:00 | post (carrossel) | Arena Automação | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhgeVxNjSzx/) |
-| seg 28/12 16:55 | post (carrossel) | BioNet Computadores | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhgXsAHl7zX/) |
-| ter 15/12 17:00 | story | 11 stories da lista de ganhadores | Goianésia - GO | ✅ publicado · [ver](https://www.instagram.com/stories/primoradestaques/4052917904550794535) |
