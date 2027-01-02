@@ -1,6 +1,6 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 01/01/2027 20:12 (horário de Brasília).
+Atualizado em 01/01/2027 21:50 (horário de Brasília).
 
 **79 agendados** · **112 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
 
