@@ -1,20 +1,20 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 02/01/2027 11:49 (horário de Brasília).
+Atualizado em 02/01/2027 12:11 (horário de Brasília).
 
-**78 agendados** · **113 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
+**77 agendados** · **114 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
 
 ## 👥 Seguir hoje (02/01)
 
 Toque no @ e siga pela @primoradestaques:
 
 - [ ] [@dollhousepetspa](https://www.instagram.com/dollhousepetspa/) · Doll House Pet Spa · 09:00
+- [ ] [@lash.studio_lsdesign](https://www.instagram.com/lash.studio_lsdesign/) · Studio LS Design · 12:00
 
 ## ⏳ Próximas publicações
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
-| sáb 02/01 12:00 | post (carrossel) | Studio LS Design | Itumbiara - GO | ⏳ agendado |
 | sáb 02/01 15:00 | post (carrossel) | Almaria Spa | Itumbiara - GO | ⏳ agendado |
 | sáb 02/01 18:00 | post (carrossel) | Lilia Lopes | Jataí - GO | ⏳ agendado |
 | sáb 02/01 20:00 | post (carrossel) | Natural Joy | Jataí - GO | ⏳ agendado |
@@ -97,9 +97,10 @@ Toque no @ e siga pela @primoradestaques:
 
 | Quando | Tipo | O quê | Cidade | Status |
 |---|---|---|---|---|
+| sáb 02/01 12:00 | post (carrossel) | Studio LS Design | Itumbiara - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhsqypMjVEr/) |
 | sáb 02/01 09:00 | post (carrossel) | Doll House Pet Spa | Itumbiara - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhsoORiD6TE/) |
 | sex 01/01 20:00 | post (carrossel) | Blitz Boutique | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhq9AZFjbEX/) |
 | sex 01/01 18:00 | post (carrossel) | Hortifruti Sabor da Terra | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/Dhq888VDTTv/) |
 | sex 01/01 15:00 | post (carrossel) | Empório Beer | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhqhKQwDTdo/) |
 | sex 01/01 12:00 | post (carrossel) | Bar da Lena | Jataí - GO | ✅ publicado · [ver](https://www.instagram.com/p/DhqF-P1Efv7/) |
-| sex 01/01 11:30 | story | 25 stories da lista de ganhadores | Itumbiara - GO | ✅ publicado · [ver](https://www.instagram.com/stories/primoradestaques/4065077188533605177) |
+| sex 01/01 11:30 | story | 24 stories da lista de ganhadores | Itumbiara - GO | ✅ publicado · [ver](https://www.instagram.com/stories/primoradestaques/4065077188533605177) |
