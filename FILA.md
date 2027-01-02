@@ -1,18 +1,12 @@
 # Fila de publicações · @primoradestaques
 
-Atualizado em 01/01/2027 21:50 (horário de Brasília).
+Atualizado em 02/01/2027 04:22 (horário de Brasília).
 
 **79 agendados** · **112 publicados** · **0 com erro** · posts do feed garantidos até **dom 17/01**
 
-## 👥 Seguir hoje (01/01)
+## 👥 Seguir hoje (02/01)
 
-Toque no @ e siga pela @primoradestaques:
-
-- [ ] [@patisseriejatai](https://www.instagram.com/patisseriejatai/) · PATIsserie · 09:00
-- [ ] [@bardalena2026](https://www.instagram.com/bardalena2026/) · Bar da Lena · 12:00
-- [ ] [@convenienciaemporio_](https://www.instagram.com/convenienciaemporio_/) · Empório Beer · 15:00
-- [ ] [@sabordaterrajatai](https://www.instagram.com/sabordaterrajatai/) · Hortifruti Sabor da Terra · 18:00
-- [ ] [@blitzboutiqueinstagram](https://www.instagram.com/blitzboutiqueinstagram/) · Blitz Boutique · 20:00
+Nenhum post publicado hoje ainda.
 
 ## ⏳ Próximas publicações
 
